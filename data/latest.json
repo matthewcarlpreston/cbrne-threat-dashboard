@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:29:55.268170+00:00",
+  "generated_at": "2026-11-29T23:48:28.374756+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 191,
@@ -3102,6 +3102,62 @@
   "twitter_signal": [
     {
       "category": "directed_energy",
+      "result_count": 37,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:28.344900+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 73,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:26.765318+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 159,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:25.127683+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 200,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:23.538086+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 732,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:21.903251+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 523,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:20.310243+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 117,
+      "window_hours": 24,
+      "fetched_at": "2026-11-29T23:48:18.675151+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "directed_energy",
       "result_count": 44,
       "window_hours": 24,
       "fetched_at": "2026-11-29T15:29:55.228742+00:00",
@@ -4835,71 +4891,15 @@
       "fetched_at": "2026-11-16T05:12:08.409499+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 213,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:50.708961+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 96,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:49.096336+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 267,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:47.511808+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 56,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:45.910835+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1280,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:44.290293+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 646,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:42.560824+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 347,
-      "window_hours": 24,
-      "fetched_at": "2026-11-15T22:35:40.945761+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 120,
-    "biological": 476,
-    "nuclear": 720,
-    "radiological": 256,
-    "explosives": 178,
-    "autonomous_weapons": 91,
-    "directed_energy": 44
+    "chemical": 117,
+    "biological": 523,
+    "nuclear": 732,
+    "radiological": 200,
+    "explosives": 159,
+    "autonomous_weapons": 73,
+    "directed_energy": 37
   }
 }
