@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T06:42:46.943256+00:00",
+  "generated_at": "2026-12-01T01:21:02.726583+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 191,
+  "total_items": 189,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,15 +13,16 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 62,
+    "chemical": 59,
     "biological": 4,
-    "nuclear": 89,
+    "nuclear": 90,
     "radiological": 2,
     "explosives": 9,
     "autonomous_weapons": 26,
     "directed_energy": 0
   },
   "country_counts": {
+    "Austria": 10,
     "United States": 80,
     "Papua New Guinea": 1,
     "Morocco": 1,
@@ -44,8 +45,7 @@
     "Israel": 4,
     "Russia": 3,
     "Australia": 7,
-    "Austria": 9,
-    "Netherlands": 10,
+    "Netherlands": 7,
     "Syria": 8,
     "Armenia": 1,
     "Iran": 3,
@@ -60,6 +60,36 @@
     "South Africa": 1
   },
   "items": [
+    {
+      "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-follow-up-mission-reviews-finlands-nuclear-and-radiation-safety-framework-and-radioactive-waste-management",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-11-30T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Symposium to Explore Latest Advances in Nuclear Energy Research and Development",
+      "url": "http://www.iaea.org/newscenter/news/iaea-symposium-to-explore-latest-advances-in-nuclear-energy-research-and-development",
+      "summary": "The latest developments in nuclear energy research and development (R&amp;D) will be in the spotlight this week at the International Symposium on Nuclear Energy R&amp;D: Advancements and Trends 2026.",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-11-30T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Anthrax Tap Kerry King and Sacred Reich For Spring Tour",
       "url": "https://gigulate.com/story/Anthrax-Tap-Kerry-King-and-Sacred-Reich-For-Spring-Tour/",
@@ -3037,69 +3067,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "IAEA Reviews Progress of Zambia’s Infrastructure Development for Nuclear Power",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-reviews-progress-of-zambias-infrastructure-development-for-nuclear-power",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-17T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Finland provides EUR 50,000 in voluntary funding to enhance OPCW’s work",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/finland-provides-eur-50000-voluntary-funding-enhance-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Finland provides EUR 50,000 in voluntary funding to enhance OPCW’s work </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"H.E. Mr Mikael Antell, Permanent Representative of the Republic of Finland to the OPCW, and Sabrina Dallafior, OPCW Director-General. (Photo: OPCW)\" height=\"417\" src=\"https://www.opcw.org/s",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-16T14:42:48+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Closing Remarks by Deputy Director-General Mekondjo Kaapanda-Girnus at Briefing for Non-Hague based Permanent Representations to the OPCW",
-      "url": "https://www.opcw.org/media-centre/speeches-statements/2026/11/closing-remarks-deputy-director-general-mekondjo-kaapanda",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Closing Remarks by Deputy Director-General Mekondjo Kaapanda-Girnus at Briefing for Non-Hague based Permanent Representations to the OPCW</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"lang\">kviray</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time class=\"datetime\" datetime=\"2026-11-16T12:49:59+01:00\" title=\"Monday ",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-16T11:49:59+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Spain provides EUR 350,000 in voluntary funding to support OPCW’s work",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/spain-provides-eur-350000-voluntary-funding-support-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Spain provides EUR 350,000 in voluntary funding to support OPCW’s work  </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"H.E. Ms Cecilia Robles Cartes, Permanent Representative of the Kingdom of Spain to the OPCW, and Sabrina Dallafior, OPCW Director-General. (Photo: OPCW)\" height=\"417\" src=\"https://www.opcw.",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-16T09:14:30+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 42,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:21:02.704722+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 109,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:21:01.114349+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 258,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:20:59.506903+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 160,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:20:57.914325+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 655,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:20:56.329410+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 654,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:20:54.753043+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 178,
+      "window_hours": 24,
+      "fetched_at": "2026-12-01T01:20:53.164957+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 37,
@@ -4835,71 +4861,15 @@
       "fetched_at": "2026-11-17T01:42:50.275879+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 128,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:33.818266+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 95,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:32.172547+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 274,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:30.543043+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 60,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:28.908839+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1236,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:27.305598+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 757,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:25.648646+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 516,
-      "window_hours": 24,
-      "fetched_at": "2026-11-16T15:05:24.044182+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 117,
-    "biological": 585,
-    "nuclear": 761,
-    "radiological": 182,
-    "explosives": 168,
-    "autonomous_weapons": 76,
-    "directed_energy": 37
+    "chemical": 178,
+    "biological": 654,
+    "nuclear": 655,
+    "radiological": 160,
+    "explosives": 258,
+    "autonomous_weapons": 109,
+    "directed_energy": 42
   }
 }
