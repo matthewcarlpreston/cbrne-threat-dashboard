@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T01:29:11.838172+00:00",
+  "generated_at": "2026-12-03T06:31:26.410276+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 194,
+  "total_items": 193,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,7 +13,7 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 61,
+    "chemical": 60,
     "biological": 6,
     "nuclear": 90,
     "radiological": 1,
@@ -23,10 +23,10 @@
   },
   "country_counts": {
     "Azerbaijan": 2,
-    "Netherlands": 8,
+    "Austria": 10,
+    "Netherlands": 7,
     "India": 18,
     "United States": 82,
-    "Austria": 10,
     "Papua New Guinea": 1,
     "Morocco": 1,
     "United Kingdom": 5,
@@ -74,6 +74,36 @@
       "gdelt_query_tag": "explosives_keyword",
       "categories": [
         "explosives"
+      ]
+    },
+    {
+      "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+      "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-02T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-02T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
       ]
     },
     {
@@ -3100,54 +3130,65 @@
       "categories": [
         "chemical"
       ]
-    },
-    {
-      "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-376-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-19T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA and Global Partnership of Nuclear Communities Strengthen Cooperation on Local Engagement",
-      "url": "http://www.iaea.org/newscenter/news/iaea-and-global-partnership-of-nuclear-communities-strengthen-cooperation-on-local-engagement",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-19T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Monaco provides EUR 40,000 in voluntary funding to enhance OPCW’s work",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/monaco-provides-eur-40000-voluntary-funding-enhance-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Monaco provides EUR 40,000 in voluntary funding to enhance OPCW’s work&nbsp;&nbsp;</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"H.E. Mr Frédéric Labarrère, Permanent Representative of the Principality of Monaco to the OPCW, and Sabrina Dallafior, OPCW Director-General. (Photo: OPCW)\" height=\"417\" src=\"http",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-18T09:42:54+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 64,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:26.389049+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 131,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:24.679968+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 380,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:23.056367+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 102,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:21.408495+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 784,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:19.779144+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 600,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:17.909388+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 172,
+      "window_hours": 24,
+      "fetched_at": "2026-12-03T06:31:16.158546+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 58,
@@ -4715,127 +4756,15 @@
       "fetched_at": "2026-11-19T07:00:05.075399+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 334,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:35.363209+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 253,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:33.726917+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 584,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:32.096072+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 3051,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:30.427058+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1559,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:28.780645+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 765,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:27.150301+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 1557,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T23:59:25.517470+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 449,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:18:01.476865+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 366,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:59.767992+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 708,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:58.090400+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 5683,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:56.402338+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1658,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:54.728839+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 822,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:53.008922+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 1644,
-      "window_hours": 24,
-      "fetched_at": "2026-11-18T15:17:51.314754+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 140,
-    "biological": 639,
-    "nuclear": 683,
-    "radiological": 105,
-    "explosives": 255,
-    "autonomous_weapons": 125,
-    "directed_energy": 58
+    "chemical": 172,
+    "biological": 600,
+    "nuclear": 784,
+    "radiological": 102,
+    "explosives": 380,
+    "autonomous_weapons": 131,
+    "directed_energy": 64
   }
 }
