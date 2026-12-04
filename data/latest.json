@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T06:31:26.410276+00:00",
+  "generated_at": "2026-12-04T07:38:11.458533+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 193,
+  "total_items": 169,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,24 +13,25 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 60,
-    "biological": 6,
-    "nuclear": 90,
+    "chemical": 45,
+    "biological": 4,
+    "nuclear": 87,
     "radiological": 1,
-    "explosives": 10,
+    "explosives": 6,
     "autonomous_weapons": 26,
     "directed_energy": 0
   },
   "country_counts": {
+    "United States": 76,
+    "Austria": 11,
+    "Syria": 7,
     "Azerbaijan": 2,
-    "Austria": 10,
-    "Netherlands": 7,
-    "India": 18,
-    "United States": 82,
+    "Netherlands": 6,
+    "India": 15,
     "Papua New Guinea": 1,
     "Morocco": 1,
     "United Kingdom": 5,
-    "China": 9,
+    "China": 7,
     "Kenya": 3,
     "Greece": 1,
     "Zimbabwe": 1,
@@ -39,27 +40,84 @@
     "Japan": 2,
     "Malaysia": 3,
     "Singapore": 1,
-    "Unknown": 2,
+    "Unknown": 1,
     "Italy": 1,
     "Philippines": 2,
     "New Zealand": 1,
-    "Israel": 4,
-    "Russia": 3,
-    "Australia": 7,
-    "Syria": 8,
+    "Israel": 2,
+    "Russia": 2,
+    "Australia": 6,
     "Armenia": 1,
-    "Iran": 3,
+    "Iran": 2,
     "Lebanon": 1,
     "Kuwait": 1,
-    "Pakistan": 2,
-    "Turkey": 1,
-    "Denmark": 1,
-    "Iraq": 1,
-    "Cambodia": 1,
-    "Estonia": 1,
-    "South Africa": 1
+    "Pakistan": 1,
+    "Turkey": 1
   },
   "items": [
+    {
+      "title": "That Security Clearance Jensen Huang Wasnt Sure He Had Was a Q Clearance , Likely for Simulated Nuclear Tests",
+      "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
+      "source_domain": "gizmodo.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-04T04:30:00+00:00",
+      "language": "English",
+      "image_url": "https://gizmodo.com/app/uploads/2026/12/Huang-1200x675.jpeg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-03T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Lebanon to hand over to France a wanted Syrian ex - general over chemical attacks – Ya Libnan",
+      "url": "https://yalibnan.com/2026/12/02/lebanon-to-hand-a-wanted-syrian-ex-general-to-france/",
+      "source_domain": "yalibnan.com",
+      "source_country": "Syria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-02T03:30:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "Series of car bombs shake north - central Mexico as cartel turf war rages",
+      "url": "http://www.thegazette.com/news/world/series-of-car-bombs-shake-north-central-mexico-as-cartel-turf-war-rages/article_18050903-3a76-5b36-a275-bd8ee5984f93.html",
+      "source_domain": "thegazette.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-02T02:15:00+00:00",
+      "language": "English",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/c/aa/caa84556-0aa9-5135-a701-06628c71a1f9/6b0f33ff83a67.image.jpg?crop=1600%2C840%2C0%2C112",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
     {
       "title": "Car bomb explodes in Mexico",
       "url": "https://www.trend.az/world/4252936.html",
@@ -2683,456 +2741,65 @@
       "categories": [
         "chemical"
       ]
-    },
-    {
-      "title": "Iran rejects Trump bioweapons claims , warns against repeat of disproved allegations that Iraq had WMD",
-      "url": "https://tribune.com.pk/story/2641331/iran-rejects-trumps-bioweapons-claims-warns-against-repeat-of-disproved-allegations",
-      "source_domain": "tribune.com.pk",
-      "source_country": "Pakistan",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:45:00+00:00",
-      "language": "English",
-      "image_url": "https://i.tribune.com.pk/media/images/iran1790561369-0/iran1790561369-0-640x480.webp",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "biological"
-      ]
-    },
-    {
-      "title": "Trump , Xi and Putin agree on UN reform , energy supplies , international courts and nuclear weapons in joint peace declaration",
-      "url": "https://cphpost.dk/2026-11-20/global/trump-xi-and-putin-agree-on-un-reform-energy-supplies-international-courts-and-nuclear-weapons-in-joint-peace-declaration/",
-      "source_domain": "cphpost.dk",
-      "source_country": "Denmark",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Sydney man charged with car bomb plot and downloading Islamic State group material",
-      "url": "http://www.dailyadvance.com/news/world/sydney-man-charged-with-car-bomb-plot-and-downloading-islamic-state-group-material/article_05d52865-b18d-56ae-99d9-de8752910ee9.html",
-      "source_domain": "dailyadvance.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.newyork1.vip.townnews.com/dailyadvance.com/content/tncms/assets/v3/editorial/b/7f/b7ff4fe7-426b-5e01-8e5f-8edf4a9e7eb7/6affdc4402607.image.jpg?crop=1763%2C926%2C0%2C124",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Sydney man charged with car bomb plot and downloading Islamic State group material",
-      "url": "http://www.thegazette.com/news/world/sydney-man-charged-with-car-bomb-plot-and-downloading-islamic-state-group-material/article_63b982b4-9d2f-55aa-bfc1-7a046177e381.html",
-      "source_domain": "thegazette.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/4/fb/4fbc8fdc-5117-5c39-91ac-2fd4548290b5/6affdcb28ef59.image.jpg?crop=5121%2C2689%2C0%2C362",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Sydney man charged with car bomb plot and downloading Islamic State group material",
-      "url": "https://www.winknews.com/news/international/sydney-man-charged-with-car-bomb-plot-and-downloading-islamic-state-group-material/article_802e60ae-dbc0-5c58-ad60-49292bc94157.html",
-      "source_domain": "winknews.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/custom/image/2c126f9c-bedd-11ef-8535-37037507a88a.png",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Sydney man charged with car bomb plot and downloading Islamic State group material",
-      "url": "http://www.cecildaily.com/ap/world/sydney-man-charged-with-car-bomb-plot-and-downloading-islamic-state-group-material/article_c262d06f-68d4-5dbc-917b-9b93a49a04c8.html",
-      "source_domain": "cecildaily.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T06:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.chicago2.vip.townnews.com/cecildaily.com/content/tncms/assets/v3/editorial/d/e3/de33b1e8-d7f1-59b4-a8f0-8d9ce35aa6a5/6affdef63c4ef.image.jpg?crop=1763%2C926%2C0%2C124",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.shanghaisun.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "shanghaisun.com",
-      "source_country": "China",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T05:45:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Netanyahu calls Iran strike  unavoidable  as Trump rallies Xi and Putin on nuclear proliferation",
-      "url": "https://aninews.in/news/world/middle-east/netanyahu-calls-iran-strike-unavoidable-as-trump-rallies-xi-and-putin-on-nuclear-proliferation20261120093339/",
-      "source_domain": "aninews.in",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T05:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.europesun.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "europesun.com",
-      "source_country": "Russia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T05:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.iraqsun.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "iraqsun.com",
-      "source_country": "Iraq",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T04:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.arabherald.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "arabherald.com",
-      "source_country": "Syria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T04:15:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran Rejects US Claims Of Developing Biological , Chemical Weapons ; Recalls Iraq WMD Controversy",
-      "url": "https://www.deccanchronicle.com/world/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy-2006118",
-      "source_domain": "deccanchronicle.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T03:30:00+00:00",
-      "language": "English",
-      "image_url": "https://www.deccanchronicle.com/h-upload/2026/11/20/2115718-iran.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran Rejects US Chemical Weapons Allegations , Cites 2003 Iraq WMD Controversy",
-      "url": "https://openthemagazine.com/world/is-iran-the-new-iraq-tehran-rejects-us-chemical-weapons-claims-invokes-2003-wmd-controversy",
-      "source_domain": "openthemagazine.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T03:15:00+00:00",
-      "language": "English",
-      "image_url": "https://media.openthemagazine.com/openthemagazine/2026-08-17/judzpcs3/ok.jpg?&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Pennsylvania man gets 46 months for Delran car bombing",
-      "url": "https://nj1015.com/delran-car-bombing-sentence/",
-      "source_domain": "nj1015.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T02:45:00+00:00",
-      "language": "English",
-      "image_url": "https://townsquare.media/site/385/files/2026/11/attachment-social-image-385-2026-11-19-18-16-09.jpg?&q=75&format=natural",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.middleeaststar.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "middleeaststar.com",
-      "source_country": "Syria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T02:45:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.batonrougepost.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "batonrougepost.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T02:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.heraldglobe.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "heraldglobe.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T02:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.iranherald.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "iranherald.com",
-      "source_country": "Iran",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T01:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.cambodiantimes.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "cambodiantimes.com",
-      "source_country": "Cambodia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T01:15:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.asiabulletin.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "asiabulletin.com",
-      "source_country": "China",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T01:15:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran denies chemical weapons allegations : US repeating Iraq war deception",
-      "url": "https://www.israelnationalnews.com/news/436678",
-      "source_domain": "israelnationalnews.com",
-      "source_country": "Israel",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T01:15:00+00:00",
-      "language": "English",
-      "image_url": "https://2.a7.org/files/pictures/000/1215322.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran rejects US claims of developing biological , chemical weapons ; recalls Iraq WMD controversy",
-      "url": "http://www.bignewsnetwork.com/news/279444073/iran-rejects-us-claims-of-developing-biological-chemical-weapons-recalls-iraq-wmd-controversy",
-      "source_domain": "bignewsnetwork.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T00:45:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/ac67bf8/3a5f66d6-71c1-452f-b5ef-e75f19ade16a/0/ANI-20261119232501-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Trump Warns Iran Pursuing Biological Weapons as Netanyahu Calls New Military Operation  Unavoidable",
-      "url": "https://www.algemeiner.com/2026/11/19/trump-warns-iran-pursuing-biological-weapons-netanyahu-calls-new-military-operation-unavoidable/",
-      "source_domain": "algemeiner.com",
-      "source_country": "Israel",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T00:15:00+00:00",
-      "language": "English",
-      "image_url": "https://www.algemeiner.com/wp-content/uploads/2026/11/2026-11-19T121326Z_2_LYNXNPEMAI1B8_RTROPTP_4_APEC-SUMMIT-1.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "biological"
-      ]
-    },
-    {
-      "title": "Nerve agent affair had connection with Estonia",
-      "url": "https://news.postimees.ee/4452469/nerve-agent-affair-had-connection-with-estonia",
-      "source_domain": "news.postimees.ee",
-      "source_country": "Estonia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T00:15:00+00:00",
-      "language": "English",
-      "image_url": "https://f9.pmo.ee/uuwHfVQXCckBNiq_QNZbchfSfR8=/1200x630/filters:focal(361x47:1065x713):format(webp)/nginx/o/2018/03/12/7680179t1h9d7d.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Why Africa needs nuclear weapons to achieve true agency",
-      "url": "https://mg.co.za/thought-leader/2026-11-19-africa-needs-nuclear-weapons/",
-      "source_domain": "mg.co.za",
-      "source_country": "South Africa",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T00:15:00+00:00",
-      "language": "English",
-      "image_url": "https://images.newsteam.io/image/400/GbSdY1y2zcjbQBgPuxSnhniRU3JwbHRX3uH7LkVk6Yv9iEiSjyUcWQJVV3itFdAb39SFDc5MGqfHRqNNQLh9GH6sJKS1FqcwbsMYuoMGSan5fQgR6qoMd1BMRJyxLLXbwPWuLaVebCCK3CND5NhtQ",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Expert says leader pledge on nuclear weapons is a start , but results remain to be seen",
-      "url": "https://www.abc.net.au/news/2026-11-20/trump-putin-xi-joint-declaration-peace-shenzhen-nuclear-risks/107407540",
-      "source_domain": "abc.net.au",
-      "source_country": "Australia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-19T23:45:00+00:00",
-      "language": "English",
-      "image_url": "https://live-production.wcms.abc-cdn.net.au/b24387753e76e1469a7bc376ab342a64?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=656&imformat=generic",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Iran reaffirms stance against weapons of mass destruction , including nuclear weapons",
-      "url": "https://www.presstv.co.uk/Detail/2025/06/30/750303/FM-Iran-victim-chemical-weapons-advocate-WMD-",
-      "source_domain": "presstv.co.uk",
-      "source_country": "Unknown",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-19T23:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/opcw-fosters-young-scientists-committed-chemical-safety-security-and",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW fosters young scientists committed to chemical safety, security and the peaceful uses of chemistry </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Participants and instructors of the OPCW Education and Training Programme on the Peaceful Uses of Chemistry for Youth,\" height=\"417\" src=\"https://www.opcw.or",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-19T10:23:49+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 80,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:11.434033+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 118,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:09.777117+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 253,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:08.099737+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 92,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:06.471645+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 788,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:04.674200+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 669,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:02.932674+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 168,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T07:38:01.312880+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 64,
@@ -4588,183 +4255,15 @@
       "fetched_at": "2026-11-20T19:43:48.473006+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 48,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:15.025275+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 81,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:13.385689+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 292,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:11.602246+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 1394,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:09.970374+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1920,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:08.301599+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 694,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:06.648908+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 261,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T06:04:04.973588+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 139,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:39.406184+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 121,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:37.706121+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 411,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:36.120350+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 1470,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:34.521854+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 2041,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:32.939668+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 709,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:31.342327+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 1947,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T20:07:29.748574+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 316,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:14.710823+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 201,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:13.074363+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 554,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:11.480718+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 2226,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:09.885808+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1596,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:08.276735+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 739,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:06.662089+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 1668,
-      "window_hours": 24,
-      "fetched_at": "2026-11-19T07:00:05.075399+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 172,
-    "biological": 600,
-    "nuclear": 784,
-    "radiological": 102,
-    "explosives": 380,
-    "autonomous_weapons": 131,
-    "directed_energy": 64
+    "chemical": 168,
+    "biological": 669,
+    "nuclear": 788,
+    "radiological": 92,
+    "explosives": 253,
+    "autonomous_weapons": 118,
+    "directed_energy": 80
   }
 }
