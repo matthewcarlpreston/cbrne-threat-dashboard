@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:38:11.458533+00:00",
+  "generated_at": "2026-12-04T20:28:26.393454+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 169,
@@ -13,9 +13,9 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 45,
+    "chemical": 44,
     "biological": 4,
-    "nuclear": 87,
+    "nuclear": 88,
     "radiological": 1,
     "explosives": 6,
     "autonomous_weapons": 26,
@@ -23,10 +23,10 @@
   },
   "country_counts": {
     "United States": 76,
-    "Austria": 11,
+    "Austria": 12,
     "Syria": 7,
     "Azerbaijan": 2,
-    "Netherlands": 6,
+    "Netherlands": 5,
     "India": 15,
     "Papua New Guinea": 1,
     "Morocco": 1,
@@ -67,6 +67,21 @@
       "image_url": "https://gizmodo.com/app/uploads/2026/12/Huang-1200x675.jpeg",
       "source": "gdelt",
       "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-04T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
       "categories": [
         "nuclear"
       ]
@@ -167,7 +182,7 @@
     {
       "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
       "url": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW launches guidelines to prevent misuse of chemicals across global supply chains </span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><span lang=\"EN-GB\">THE HAGUE, Netherlands— 1 December Year —The Organisation for the Prohibition of Chemical Weapons (OPCW)&nbsp;launched the </span><em><span lang=\"EN-GB\">Indicative Guidelines on Know Your Customer (KYC) in the Chemic",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW launches guidelines to prevent misuse of chemicals across global supply chains </span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><span lang=\"EN-GB\">THE HAGUE, Netherlands— 1 December 2026 —The Organisation for the Prohibition of Chemical Weapons (OPCW)&nbsp;launched the </span><em><span lang=\"EN-GB\">Indicative Guidelines on Know Your Customer (KYC) in the Chemic",
       "source_domain": "OPCW",
       "source_country": "Netherlands",
       "tone": null,
@@ -2726,24 +2741,65 @@
       "categories": [
         "radiological"
       ]
-    },
-    {
-      "title": "Germany provides EUR 1.4 million in voluntary funding to enhance OPCW’s work",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/germany-provides-eur-14-million-voluntary-funding-enhance-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Germany provides EUR 1.4 million in voluntary funding to enhance OPCW’s work</span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><a href=\"https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.opcw.org%2Fabout-us%2Fmember-states%2Fgermany&amp;data=05%7C02%7Ckrizia.viray%40opcw.org%7C809d3b9d099d489debf408df461539b1%7C45a0f6282a9f4a47984940b3869e797a%7C1%7",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T12:39:53+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 62,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:26.365201+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 99,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:24.720534+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 207,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:23.060929+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 320,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:21.443961+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 751,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:19.777393+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 669,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:18.158250+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 117,
+      "window_hours": 24,
+      "fetched_at": "2026-12-04T20:28:16.536732+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 80,
@@ -4199,71 +4255,15 @@
       "fetched_at": "2026-11-21T05:58:42.468414+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 42,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:58.166632+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 99,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:56.555161+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 339,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:54.936031+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 1510,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:53.344948+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1466,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:51.723051+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 664,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:50.070987+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 233,
-      "window_hours": 24,
-      "fetched_at": "2026-11-20T19:43:48.473006+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 168,
+    "chemical": 117,
     "biological": 669,
-    "nuclear": 788,
-    "radiological": 92,
-    "explosives": 253,
-    "autonomous_weapons": 118,
-    "directed_energy": 80
+    "nuclear": 751,
+    "radiological": 320,
+    "explosives": 207,
+    "autonomous_weapons": 99,
+    "directed_energy": 62
   }
 }
