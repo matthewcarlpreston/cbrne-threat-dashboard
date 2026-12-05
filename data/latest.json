@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:28:26.393454+00:00",
+  "generated_at": "2026-12-05T06:29:27.416486+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 169,
+  "total_items": 168,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,10 +15,10 @@
   "category_counts": {
     "chemical": 44,
     "biological": 4,
-    "nuclear": 88,
-    "radiological": 1,
+    "nuclear": 89,
+    "radiological": 0,
     "explosives": 6,
-    "autonomous_weapons": 26,
+    "autonomous_weapons": 25,
     "directed_energy": 0
   },
   "country_counts": {
@@ -35,7 +35,7 @@
     "Kenya": 3,
     "Greece": 1,
     "Zimbabwe": 1,
-    "Nigeria": 3,
+    "Nigeria": 2,
     "Canada": 2,
     "Japan": 2,
     "Malaysia": 3,
@@ -55,6 +55,22 @@
     "Turkey": 1
   },
   "items": [
+    {
+      "title": "Fire kills five at Russia main nuclear weapons research centre",
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+      "source_domain": "euronews.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-04T11:00:00+00:00",
+      "language": "English",
+      "image_url": "https://images.euronews.com/articles/stories/10/02/01/99/1200x675_cmsv2_8e45fa94-0ab1-5d14-9ce1-7f073c3b3e3c-10020199.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "That Security Clearance Jensen Huang Wasnt Sure He Had Was a Q Clearance , Likely for Simulated Nuclear Tests",
       "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
@@ -2709,41 +2725,65 @@
       "categories": [
         "autonomous_weapons"
       ]
-    },
-    {
-      "title": "Killer robots must have no place in our future : UN Chief – The Moderate Voice",
-      "url": "https://themoderatevoice.com/killer-robots-must-have-no-place-in-our-future-un-chief/",
-      "source_domain": "themoderatevoice.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T21:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "autonomous_weapons"
-      ]
-    },
-    {
-      "title": "We will not allow that , Trump warns Iran over dirty bomb allegations",
-      "url": "https://pmnewsnigeria.com/2026/11/20/we-will-not-allow-that-trump-warns-iran-over-dirty-bomb-allegations/",
-      "source_domain": "pmnewsnigeria.com",
-      "source_country": "Nigeria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-20T21:45:00+00:00",
-      "language": "English",
-      "image_url": "https://cdn.pmnewsnigeria.com/wp-content/uploads/2026/11/Trump-1.webp",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "radiological"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 51,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:27.397009+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 116,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:25.781256+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 218,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:24.178158+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 377,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:22.591307+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 811,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:20.938502+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 670,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:19.345734+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 133,
+      "window_hours": 24,
+      "fetched_at": "2026-12-05T06:29:17.757744+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 62,
@@ -4199,71 +4239,15 @@
       "fetched_at": "2026-11-21T14:23:48.530777+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 36,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:52.293469+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 97,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:50.618340+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 309,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:48.996490+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 1304,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:47.365458+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1549,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:45.734153+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 614,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:44.120152+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 218,
-      "window_hours": 24,
-      "fetched_at": "2026-11-21T05:58:42.468414+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 117,
-    "biological": 669,
-    "nuclear": 751,
-    "radiological": 320,
-    "explosives": 207,
-    "autonomous_weapons": 99,
-    "directed_energy": 62
+    "chemical": 133,
+    "biological": 670,
+    "nuclear": 811,
+    "radiological": 377,
+    "explosives": 218,
+    "autonomous_weapons": 116,
+    "directed_energy": 51
   }
 }
