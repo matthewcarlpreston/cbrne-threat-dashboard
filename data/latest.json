@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T06:14:42.670053+00:00",
+  "generated_at": "2026-12-06T20:00:48.133773+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 148,
+  "total_items": 147,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -18,7 +18,7 @@
     "nuclear": 90,
     "radiological": 0,
     "explosives": 6,
-    "autonomous_weapons": 4,
+    "autonomous_weapons": 3,
     "directed_energy": 0
   },
   "country_counts": {
@@ -35,7 +35,7 @@
     "Kenya": 3,
     "Greece": 1,
     "Zimbabwe": 1,
-    "Nigeria": 2,
+    "Nigeria": 1,
     "Canada": 2,
     "Japan": 1,
     "Malaysia": 3,
@@ -2387,25 +2387,65 @@
       "categories": [
         "chemical"
       ]
-    },
-    {
-      "title": "Nations agree to further talks on regulating AI  killer robots and drones",
-      "url": "https://www.africanews.com/2026/11/22/nations-agree-to-further-talks-on-regulating-ai-killer-robots-and-drones/",
-      "source_domain": "africanews.com",
-      "source_country": "Nigeria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-22T10:30:00+00:00",
-      "language": "English",
-      "image_url": "https://images.euronews.com/articles/stories/10/00/31/68/1024x538_cmsv2_2a3df977-65bc-5375-b7b4-5b4f13f74cbc-10003168.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "autonomous_weapon_keyword",
-      "categories": [
-        "autonomous_weapons"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 50,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:48.122750+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 87,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:46.529794+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 124,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:44.926899+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 149,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:43.098276+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 726,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:41.462470+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 680,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:39.827222+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 137,
+      "window_hours": 24,
+      "fetched_at": "2026-12-06T20:00:38.214331+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 45,
@@ -3805,71 +3845,15 @@
       "fetched_at": "2026-11-22T23:23:08.428353+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 44,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:15:00.900104+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 92,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:59.320272+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 185,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:57.695095+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 654,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:56.080745+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1296,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:54.462013+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 541,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:52.872754+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 179,
-      "window_hours": 24,
-      "fetched_at": "2026-11-22T14:14:51.287833+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 139,
-    "biological": 633,
-    "nuclear": 770,
-    "radiological": 156,
-    "explosives": 161,
-    "autonomous_weapons": 84,
-    "directed_energy": 45
+    "chemical": 137,
+    "biological": 680,
+    "nuclear": 726,
+    "radiological": 149,
+    "explosives": 124,
+    "autonomous_weapons": 87,
+    "directed_energy": 50
   }
 }
