@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T01:30:07.981791+00:00",
+  "generated_at": "2026-12-08T17:50:23.207209+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 144,
+  "total_items": 139,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,24 +15,24 @@
   "category_counts": {
     "chemical": 43,
     "biological": 4,
-    "nuclear": 89,
+    "nuclear": 86,
     "radiological": 0,
-    "explosives": 6,
+    "explosives": 4,
     "autonomous_weapons": 2,
     "directed_energy": 0
   },
   "country_counts": {
+    "Netherlands": 4,
     "Austria": 13,
     "United States": 59,
     "Syria": 7,
     "Azerbaijan": 2,
-    "Netherlands": 4,
-    "India": 13,
+    "India": 10,
     "Papua New Guinea": 1,
     "Morocco": 1,
     "United Kingdom": 4,
     "China": 7,
-    "Kenya": 3,
+    "Kenya": 2,
     "Greece": 1,
     "Zimbabwe": 1,
     "Nigeria": 1,
@@ -45,7 +45,7 @@
     "Philippines": 1,
     "New Zealand": 1,
     "Israel": 2,
-    "Russia": 2,
+    "Russia": 1,
     "Australia": 6,
     "Armenia": 1,
     "Iran": 2,
@@ -54,6 +54,21 @@
     "Pakistan": 1
   },
   "items": [
+    {
+      "title": "Ghana President John Dramani Mahama Visits the OPCW",
+      "url": "https://www.opcw.org/media-centre/news/2026/12/ghana-president-john-dramani-mahama-visits-opcw",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Ghana President John Dramani Mahama Visits the OPCW  </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Ghana President John Dramani Mahama Visits the OPCW  \" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/content/55695200699_5b326a358f_k.jpg?itok=i8vGB3KP\" wi",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-07T10:41:27+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
     {
       "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
       "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
@@ -2245,104 +2260,65 @@
       "categories": [
         "autonomous_weapons"
       ]
-    },
-    {
-      "title": "Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/opening-statement-director-general-thirty-first-session-conference-states",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Opening Statement by the Director-General to the Thirty-First Session of the Conference of the States Parties</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Opening Statement by the Director-General \" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/content/5",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T08:38:30+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Indian and Malaysian armies hold joint counter - IED drill during exercise Harimau Shakti 2026",
-      "url": "https://news.webindia123.com/news/Articles/World/20261124/4523794.html",
-      "source_domain": "news.webindia123.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T07:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Indian and Malaysian armies hold joint counter - IED drill during exercise Harimau Shakti 2026",
-      "url": "https://aninews.in/news/world/asia/indian-and-malaysian-armies-hold-joint-counter-ied-drill-during-exercise-harimau-shakti-202620261124115206/",
-      "source_domain": "aninews.in",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T07:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "German intelligence assessments warn Russia could place a nuclear weapon in orbit by year - end",
-      "url": "http://www.russiaherald.com/news/279451455/german-intelligence-assessments-warn-russia-could-place-a-nuclear-weapon-in-orbit-by-year-end",
-      "source_domain": "russiaherald.com",
-      "source_country": "Russia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T06:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/855c96c/04df0268-5a7d-4f2f-811d-855047a35365/0/ANI-20261124031441-600x315.jpeg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "German intelligence assessments warn Russia could place a nuclear weapon in orbit by year - end",
-      "url": "http://www.kenyastar.com/news/279451455/german-intelligence-assessments-warn-russia-could-place-a-nuclear-weapon-in-orbit-by-year-end",
-      "source_domain": "kenyastar.com",
-      "source_country": "Kenya",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T06:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/855c96c/04df0268-5a7d-4f2f-811d-855047a35365/0/ANI-20261124031441-600x315.jpeg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "German intelligence assessments warn Russia could place a nuclear weapon in orbit by year - end",
-      "url": "https://news.webindia123.com/news/Articles/World/20261124/4523728.html",
-      "source_domain": "news.webindia123.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T04:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 61,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:23.196317+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 112,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:21.541078+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 239,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:19.781083+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 83,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:18.122184+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 948,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:16.418125+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 625,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:14.746698+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 215,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T17:50:13.096759+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 47,
@@ -3686,71 +3662,15 @@
       "fetched_at": "2026-11-24T22:03:38.768868+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 39,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:44.839620+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 85,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:43.226524+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 223,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:41.617808+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 1859,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:39.976247+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1194,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:38.333388+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 462,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:36.699489+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 225,
-      "window_hours": 24,
-      "fetched_at": "2026-11-24T08:50:35.061546+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 194,
-    "biological": 647,
-    "nuclear": 848,
-    "radiological": 101,
-    "explosives": 167,
-    "autonomous_weapons": 141,
-    "directed_energy": 47
+    "chemical": 215,
+    "biological": 625,
+    "nuclear": 948,
+    "radiological": 83,
+    "explosives": 239,
+    "autonomous_weapons": 112,
+    "directed_energy": 61
   }
 }
