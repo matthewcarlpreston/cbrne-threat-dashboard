@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T06:44:18.988582+00:00",
+  "generated_at": "2026-12-08T01:30:07.981791+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 147,
+  "total_items": 144,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,24 +13,24 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 44,
+    "chemical": 43,
     "biological": 4,
-    "nuclear": 90,
+    "nuclear": 89,
     "radiological": 0,
     "explosives": 6,
-    "autonomous_weapons": 3,
+    "autonomous_weapons": 2,
     "directed_energy": 0
   },
   "country_counts": {
     "Austria": 13,
-    "United States": 60,
+    "United States": 59,
     "Syria": 7,
     "Azerbaijan": 2,
-    "Netherlands": 5,
+    "Netherlands": 4,
     "India": 13,
     "Papua New Guinea": 1,
     "Morocco": 1,
-    "United Kingdom": 5,
+    "United Kingdom": 4,
     "China": 7,
     "Kenya": 3,
     "Greece": 1,
@@ -2340,56 +2340,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Zack Polanski backs report endorsing Nato membership and maintaining nuclear weapons",
-      "url": "https://www.theguardian.com/politics/2026/nov/24/zack-polanski-backs-report-endorsing-nato-membership-maintaining-nuclear-weapons",
-      "source_domain": "theguardian.com",
-      "source_country": "United Kingdom",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-24T01:30:00+00:00",
-      "language": "English",
-      "image_url": "https://i.guim.co.uk/img/media/631070f63a2fb9a39634bf065f768197aa90271b/519_0_4025_3220/master/4025.jpg?&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=230a70d736581c407bcd9ea1f4f18e06",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "AUTONOMOUS WEAPONS : UN Fails To Reach Deal On Limits For Machines That Can Make Lethal Decisions",
-      "url": "https://www.theyeshivaworld.com/news/general/2626954/autonomous-weapons-un-fails-to-reach-deal-on-limits-for-machines-that-can-make-lethal-decisions.html",
-      "source_domain": "theyeshivaworld.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-23T21:30:00+00:00",
-      "language": "English",
-      "image_url": "https://www.theyeshivaworld.com/wp-content/uploads/2026/11/NaqmLd4Z.webp",
-      "source": "gdelt",
-      "gdelt_query_tag": "autonomous_weapon_keyword",
-      "categories": [
-        "autonomous_weapons"
-      ]
-    },
-    {
-      "title": "Conference of the States Parties to the Chemical Weapons Convention opens",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/conference-states-parties-chemical-weapons-convention-opens",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Conference of the States Parties to the Chemical Weapons Convention opens </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Conference of the States Parties to the Chemical Weapons Convention opens \" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/content/5566",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-23T09:09:41+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 47,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:30:07.964410+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 141,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:30:06.346178+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 167,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:30:04.712907+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 101,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:30:03.063305+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 848,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:30:01.360040+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 647,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:29:59.713004+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 194,
+      "window_hours": 24,
+      "fetched_at": "2026-12-08T01:29:58.049014+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 55,
@@ -3733,71 +3742,15 @@
       "fetched_at": "2026-11-24T08:50:35.061546+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 37,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:50.782046+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 84,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:49.132500+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 217,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:47.452417+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 2172,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:45.826295+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1149,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:44.197651+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 494,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:42.587211+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 243,
-      "window_hours": 24,
-      "fetched_at": "2026-11-23T23:33:40.949208+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 148,
-    "biological": 678,
-    "nuclear": 714,
-    "radiological": 139,
-    "explosives": 150,
-    "autonomous_weapons": 104,
-    "directed_energy": 55
+    "chemical": 194,
+    "biological": 647,
+    "nuclear": 848,
+    "radiological": 101,
+    "explosives": 167,
+    "autonomous_weapons": 141,
+    "directed_energy": 47
   }
 }
