@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T03:23:19.791955+00:00",
+  "generated_at": "2026-12-09T20:09:32.917818+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 100,
+  "total_items": 87,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,21 +13,21 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 32,
+    "chemical": 21,
     "biological": 3,
-    "nuclear": 60,
+    "nuclear": 58,
     "radiological": 0,
     "explosives": 4,
     "autonomous_weapons": 1,
     "directed_energy": 0
   },
   "country_counts": {
-    "Netherlands": 4,
+    "Netherlands": 2,
     "Austria": 12,
-    "United States": 39,
-    "Syria": 3,
+    "United States": 35,
+    "Syria": 1,
     "Azerbaijan": 2,
-    "India": 9,
+    "India": 6,
     "Papua New Guinea": 1,
     "Morocco": 1,
     "United Kingdom": 3,
@@ -46,9 +46,7 @@
     "New Zealand": 1,
     "Israel": 1,
     "Russia": 1,
-    "Australia": 1,
-    "Armenia": 1,
-    "Iran": 1
+    "Australia": 1
   },
   "items": [
     {
@@ -1428,215 +1426,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "UK nuclear test veterans win 40 - year battle for inquiry into Cold War tests they say damaged health",
-      "url": "http://www.cecildaily.com/ap/world/uk-nuclear-test-veterans-win-40-year-battle-for-inquiry-into-cold-war-tests-they/article_0ee809e8-219f-58df-9b8d-5f1477a87068.html",
-      "source_domain": "cecildaily.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T14:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.chicago2.vip.townnews.com/cecildaily.com/content/tncms/assets/v3/editorial/7/51/751e5173-1f46-510e-9fb5-5d4f5570988e/6b06d2fd9324b.image.jpg?crop=1763%2C926%2C0%2C124",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Katz Calls for Iran Strike , Cites Chemical Weapons Threat ; Eisenkot Government Reportedly Near",
-      "url": "https://cbn.com/news/israel/katz-calls-iran-strike-cites-chemical-weapons-threat-eisenkot-government-reportedly",
-      "source_domain": "cbn.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T14:15:00+00:00",
-      "language": "English",
-      "image_url": "https://cbn.com/sites/default/files/media/slider/images/ap26328726314915.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "OPCW takes key step towards designation of laboratories for biotoxin analysis",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/opcw-takes-key-step-towards-designation-laboratories-biotoxin-analysis",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW takes key step towards designation of laboratories for biotoxin analysis</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"OPCW takes key step towards designation of laboratories for biotoxin analysis\" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/conten",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T11:27:15+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Eisenkot Ally Says Israel Need Not Strike Iran Now Over Chemical Weapons",
-      "url": "https://english.aawsat.com/world/5345440-eisenkot-ally-says-israel-need-not-strike-iran-now-over-chemical-weapons",
-      "source_domain": "english.aawsat.com",
-      "source_country": "Syria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T10:30:00+00:00",
-      "language": "English",
-      "image_url": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1891461.jpeg.webp?VersionId=W1sIawDVcwciENUnmcZSVpb3dpvsQDSq",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran is developing chemical weapons , Israel and the US are preparing for a possible attack : Katz",
-      "url": "https://nt.am/en/news/363785/",
-      "source_domain": "nt.am",
-      "source_country": "Armenia",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T10:30:00+00:00",
-      "language": "English",
-      "image_url": "https://nt.am/files/data/news/2026/11/25/pics/large/b008df4c1a.webp",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "OPCW honours victims of chemical weapons at Conference of the States Parties",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/opcw-honours-victims-chemical-weapons-conference-states-parties",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW honours victims of chemical weapons at Conference of the States Parties</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"OPCW Honours Victims of Chemical Weapons at Conference of the States Parties\" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/content/",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T10:22:14+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Iran War Updates : Iran developing chemical weapons , Israeli defense minister claims – Ya Libnan",
-      "url": "https://yalibnan.com/2026/11/25/iran-war-updates-iran-developing-chemical-weapons-israeli-defense-minister-claims/",
-      "source_domain": "yalibnan.com",
-      "source_country": "Syria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T05:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Israeli Defense Minister Warns Iran Developing Chemical Weapons – Chennaionline",
-      "url": "https://www.chennaionline.com/news/israeli-defense-minister-warns-iran-developing-chemical-weapons/",
-      "source_domain": "chennaionline.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T05:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Israel Defence Minister claims Iran developing Chemical Weapons , Tehran warns  US bases within strike range",
-      "url": "http://www.batonrougepost.com/news/279452993/israel-defence-minister-claims-iran-developing-chemical-weapons-tehran-warns-us-bases-within-strike-range",
-      "source_domain": "batonrougepost.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T05:15:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/1511214/15977e0d-0305-49ca-bab2-b267d7eca13d/0/ANI-20261125024743-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Israel Defence Minister claims Iran developing Chemical Weapons , Tehran warns  US bases within strike range",
-      "url": "http://www.iranherald.com/news/279452993/israel-defence-minister-claims-iran-developing-chemical-weapons-tehran-warns-us-bases-within-strike-range",
-      "source_domain": "iranherald.com",
-      "source_country": "Iran",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T04:15:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/1511214/15977e0d-0305-49ca-bab2-b267d7eca13d/0/ANI-20261125024743-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Israeli Defence Minister says Iran is developing chemical weapons",
-      "url": "https://www.thehindu.com/news/international/israeli-defence-minister-says-iran-is-developing-chemical-weapons/article71740979.ece",
-      "source_domain": "thehindu.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T03:45:00+00:00",
-      "language": "English",
-      "image_url": "https://th-i.thgim.com/public/incoming/fatf8h/article71740986.ece/alternates/LANDSCAPE_1200/2026-09-01T132701Z_1549969438_RC2DANARHEL6_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-KATZ.JPG",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Western intelligence warns Russia could launch nuclear weapon into space soon",
-      "url": "https://13wham.com/news/nation-world/western-intelligence-warns-russia-could-launch-nuclear-weapon-into-space-soon-nato-russia",
-      "source_domain": "13wham.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T03:30:00+00:00",
-      "language": "English",
-      "image_url": "https://13wham.com/resources/media2/16x9/3302/1320/0x1/90/c67421af-c69c-4fd4-95f3-cd3a5912b35d-GettyImages2305138742.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Iran slams US over unpaid OPCW dues , warns of threat to global security",
-      "url": "https://www.business-standard.com/world-news/iran-slams-us-over-unpaid-opcw-dues-warns-of-threat-to-global-security-126112500022_1.html",
-      "source_domain": "business-standard.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-25T03:30:00+00:00",
-      "language": "English",
-      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/21/thumb/fitandfill/1200X628/1774059011-6316.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 148,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:32.904353+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 108,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:31.259807+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 150,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:29.657863+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 131,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:28.050687+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 752,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:26.374470+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 593,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:24.756976+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 250,
+      "window_hours": 24,
+      "fetched_at": "2026-12-09T20:09:23.127141+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 70,
@@ -2980,71 +2828,15 @@
       "fetched_at": "2026-11-25T21:14:01.967790+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 35,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:24.954623+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 95,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:23.300931+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 222,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:21.685653+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 4391,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:20.050750+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 1401,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:18.403654+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 576,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:16.772865+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 300,
-      "window_hours": 24,
-      "fetched_at": "2026-11-25T07:24:15.147667+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 200,
-    "biological": 646,
-    "nuclear": 862,
-    "radiological": 94,
-    "explosives": 246,
-    "autonomous_weapons": 109,
-    "directed_energy": 70
+    "chemical": 250,
+    "biological": 593,
+    "nuclear": 752,
+    "radiological": 131,
+    "explosives": 150,
+    "autonomous_weapons": 108,
+    "directed_energy": 148
   }
 }
