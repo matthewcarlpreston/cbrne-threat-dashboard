@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T05:20:36.139921+00:00",
+  "generated_at": "2026-12-12T21:45:25.228772+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 36,
+  "total_items": 30,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,12 +13,12 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 9,
+    "chemical": 6,
     "biological": 3,
-    "nuclear": 19,
+    "nuclear": 18,
     "radiological": 0,
-    "explosives": 4,
-    "autonomous_weapons": 1,
+    "explosives": 3,
+    "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
@@ -28,10 +28,7 @@
     "Syria": 1,
     "Azerbaijan": 1,
     "India": 1,
-    "Papua New Guinea": 1,
-    "Morocco": 1,
-    "United Kingdom": 3,
-    "China": 2
+    "Papua New Guinea": 1
   },
   "items": [
     {
@@ -494,105 +491,65 @@
       "categories": [
         "explosives"
       ]
-    },
-    {
-      "title": "Morocco Takes Part in 31st Conference of States Parties to Chemical Weapons Convention in The Hague – The North Africa Post",
-      "url": "https://northafricapost.com/101939-morocco-takes-part-in-31st-conference-of-states-parties-to-chemical-weapons-convention-in-the-hague.html",
-      "source_domain": "northafricapost.com",
-      "source_country": "Morocco",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T20:30:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Six  Iranian drone swarm RAF base as US forces swoop in on  suspected attack",
-      "url": "https://www.dailystar.co.uk/news/us-news/six-iranian-drones-swarm-raf-37925357",
-      "source_domain": "dailystar.co.uk",
-      "source_country": "United Kingdom",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T18:15:00+00:00",
-      "language": "English",
-      "image_url": "https://i2-prod.dailystar.co.uk/article37925442.ece/ALTERNATES/s1200d/0_RAF-Lakenheath-drones-incident.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "autonomous_weapon_keyword",
-      "categories": [
-        "autonomous_weapons"
-      ]
-    },
-    {
-      "title": "Putin crony issues chilling WW3 threat -  We certainly can use nuclear weapon | World | News",
-      "url": "https://www.express.co.uk/news/world/2270023/putin-crony-ww3-threat-ukraine-kushner",
-      "source_domain": "express.co.uk",
-      "source_country": "United Kingdom",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T14:30:00+00:00",
-      "language": "English",
-      "image_url": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7252724.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "CHINA - HEILONGJIANG - HARBIN - JAPAN WARTIME CHEMICAL WEAPONS - NEW FINDINGS ( CN )",
-      "url": "http://www.shanghainews.net/news/279470665/china-heilongjiang-harbin-japans-wartime-chemical-weapons-new-findings-cn",
-      "source_domain": "shanghainews.net",
-      "source_country": "China",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T13:30:00+00:00",
-      "language": "English",
-      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/5c0f0f9/6522cfd9-da8b-4d72-8ea3-a2a72d7756a1/0/XxjpbeE000219-20261128-PEPFN0A001-600x315.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Furry terrorist  who  meowed  at cops arrested over bomb plot",
-      "url": "https://www.dailystar.co.uk/news/latest-news/furry-terrorist-who-meowed-cops-37922006",
-      "source_domain": "dailystar.co.uk",
-      "source_country": "United Kingdom",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T12:45:00+00:00",
-      "language": "English",
-      "image_url": "https://i2-prod.dailystar.co.uk/article37922187.ece/ALTERNATES/s1200d/0_Meowing-menace-arrested-over-bomb-threat-at-furry-convention.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "New findings may shed light on burial sites of Japan wartime chemical weapons",
-      "url": "http://en.people.cn/n3/2026/1128/c90000-20524143.html",
-      "source_domain": "en.people.cn",
-      "source_country": "China",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T07:15:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 73,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:25.215488+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 96,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:23.598180+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 197,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:21.996625+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 64,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:20.382621+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 856,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:18.777486+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 659,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:17.182505+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 152,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T21:45:15.563606+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 78,
@@ -1768,127 +1725,15 @@
       "fetched_at": "2026-11-29T06:02:05.008434+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 100,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:34.687126+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 79,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:33.092943+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 163,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:31.503429+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 266,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:29.909848+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 657,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:28.326592+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 538,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:26.700099+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 135,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T19:41:24.995167+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 89,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:19.985960+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 63,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:18.372917+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 144,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:16.745638+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 364,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:15.130106+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 740,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:13.486153+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 541,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:11.863463+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 107,
-      "window_hours": 24,
-      "fetched_at": "2026-11-28T06:42:10.217104+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 196,
-    "biological": 644,
-    "nuclear": 1146,
-    "radiological": 72,
-    "explosives": 152,
-    "autonomous_weapons": 112,
-    "directed_energy": 78
+    "chemical": 152,
+    "biological": 659,
+    "nuclear": 856,
+    "radiological": 64,
+    "explosives": 197,
+    "autonomous_weapons": 96,
+    "directed_energy": 73
   }
 }
