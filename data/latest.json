@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T09:02:09.844443+00:00",
+  "generated_at": "2026-12-12T05:20:36.139921+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 35,
+  "total_items": 36,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,25 +15,85 @@
   "category_counts": {
     "chemical": 9,
     "biological": 3,
-    "nuclear": 18,
+    "nuclear": 19,
     "radiological": 0,
     "explosives": 4,
     "autonomous_weapons": 1,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 13,
-    "Netherlands": 2,
-    "United States": 9,
+    "Netherlands": 3,
+    "Austria": 16,
+    "United States": 7,
     "Syria": 1,
     "Azerbaijan": 1,
-    "India": 2,
+    "India": 1,
     "Papua New Guinea": 1,
     "Morocco": 1,
     "United Kingdom": 3,
     "China": 2
   },
   "items": [
+    {
+      "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
+      "url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW)\" height=\"417\" src=\"https://www.opcw.or",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T13:26:52+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
       "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
@@ -530,57 +590,65 @@
       "categories": [
         "chemical"
       ]
-    },
-    {
-      "title": "Is Russia about to launch a nuclear weapon into Earth orbit ? A space law expert explains the threat",
-      "url": "https://www.hindustantimes.com/world-news/us-news/is-russia-about-to-launch-a-nuclear-weapon-into-earth-s-orbit-a-space-law-expert-explains-the-threat-101795839972656.html",
-      "source_domain": "hindustantimes.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T05:15:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "The World Knows Nuclear Weapons Are Dangerous . Now What ?",
-      "url": "https://www.pressenza.com/2026/11/the-world-knows-nuclear-weapons-are-dangerous-now-what/",
-      "source_domain": "pressenza.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-27T23:45:00+00:00",
-      "language": "English",
-      "image_url": "https://www.pressenza.com/wp-content/uploads/2026/11/Building-the-Question-Together.webp",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Theyve been building chemical weapons since  83 . Stop pretending Iran is bluffing",
-      "url": "http://www.washingtonexaminer.com/op-eds/4816371/iran-chemical-weapons-program-threat/",
-      "source_domain": "washingtonexaminer.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-27T22:30:00+00:00",
-      "language": "English",
-      "image_url": "http://www.washingtonexaminer.com/wp-content/uploads/2026/11/tehran-missile-billboard.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 78,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:36.131110+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 112,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:34.488133+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 152,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:32.788885+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 72,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:31.165220+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1146,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:29.527688+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 644,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:27.848143+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 196,
+      "window_hours": 24,
+      "fetched_at": "2026-12-12T05:20:26.190054+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 125,
@@ -1812,71 +1880,15 @@
       "fetched_at": "2026-11-28T06:42:10.217104+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 48,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:55.914483+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 79,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:54.305828+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 165,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:52.688749+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 465,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:51.051408+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 813,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:49.372493+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 458,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:47.702094+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 128,
-      "window_hours": 24,
-      "fetched_at": "2026-11-27T20:49:46.075385+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 430,
-    "biological": 591,
-    "nuclear": 1549,
-    "radiological": 105,
-    "explosives": 140,
-    "autonomous_weapons": 93,
-    "directed_energy": 125
+    "chemical": 196,
+    "biological": 644,
+    "nuclear": 1146,
+    "radiological": 72,
+    "explosives": 152,
+    "autonomous_weapons": 112,
+    "directed_energy": 78
   }
 }
