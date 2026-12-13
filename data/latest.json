@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:45:25.228772+00:00",
+  "generated_at": "2026-12-13T12:04:01.767001+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 30,
+  "total_items": 27,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,22 +13,21 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 6,
-    "biological": 3,
+    "chemical": 5,
+    "biological": 2,
     "nuclear": 18,
     "radiological": 0,
-    "explosives": 3,
+    "explosives": 2,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
     "Netherlands": 3,
     "Austria": 16,
-    "United States": 7,
+    "United States": 5,
     "Syria": 1,
     "Azerbaijan": 1,
-    "India": 1,
-    "Papua New Guinea": 1
+    "India": 1
   },
   "items": [
     {
@@ -443,57 +442,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Anthrax Tap Kerry King and Sacred Reich For Spring Tour",
-      "url": "https://gigulate.com/story/Anthrax-Tap-Kerry-King-and-Sacred-Reich-For-Spring-Tour/",
-      "source_domain": "gigulate.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-29T09:15:00+00:00",
-      "language": "English",
-      "image_url": "http://gigulate.com/_images/artists/4110_full.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "biological"
-      ]
-    },
-    {
-      "title": "Solomon Islands prioritises chemical weapons law reform",
-      "url": "https://www.postcourier.com.pg/solomon-islands-prioritises-chemical-weapons-law-reform/",
-      "source_domain": "postcourier.com.pg",
-      "source_country": "Papua New Guinea",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-29T07:15:00+00:00",
-      "language": "English",
-      "image_url": "https://www.postcourier.com.pg/wp-content/uploads/2026/11/Normal-PC-Online-News-Template-_20261129_141418_0000.png",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "US Forces Help Interdict Vessel With Hidden Weapons Cache",
-      "url": "https://www.theepochtimes.com/world/us-forces-help-interdict-vessel-with-hidden-weapons-cache-6130425",
-      "source_domain": "theepochtimes.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-11-28T22:30:00+00:00",
-      "language": "English",
-      "image_url": "https://img.theepochtimes.com/assets/uploads/2026/11/28/id6130426-Colombian-Vessel-with-Weapons.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 55,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:04:01.754201+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 70,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:04:00.172682+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 166,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:03:58.556580+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 62,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:03:56.977002+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 881,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:03:55.395012+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 725,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:03:53.815744+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 147,
+      "window_hours": 24,
+      "fetched_at": "2026-12-13T12:03:52.221977+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 73,
@@ -1669,71 +1676,15 @@
       "fetched_at": "2026-11-29T15:29:45.340403+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 72,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:14.902316+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 108,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:13.196778+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 190,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:11.492460+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 270,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:09.890530+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 623,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:08.253735+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 506,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:06.615310+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 140,
-      "window_hours": 24,
-      "fetched_at": "2026-11-29T06:02:05.008434+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 152,
-    "biological": 659,
-    "nuclear": 856,
-    "radiological": 64,
-    "explosives": 197,
-    "autonomous_weapons": 96,
-    "directed_energy": 73
+    "chemical": 147,
+    "biological": 725,
+    "nuclear": 881,
+    "radiological": 62,
+    "explosives": 166,
+    "autonomous_weapons": 70,
+    "directed_energy": 55
   }
 }
