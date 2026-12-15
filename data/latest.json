@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T03:46:13.698431+00:00",
+  "generated_at": "2026-12-15T00:50:19.933957+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 25,
+  "total_items": 23,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -14,22 +14,52 @@
   },
   "category_counts": {
     "chemical": 5,
-    "biological": 2,
-    "nuclear": 16,
+    "biological": 1,
+    "nuclear": 15,
     "radiological": 0,
     "explosives": 2,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
+    "Austria": 13,
     "Netherlands": 3,
-    "Austria": 14,
-    "United States": 5,
+    "United States": 4,
     "Syria": 1,
     "Azerbaijan": 1,
     "India": 1
   },
   "items": [
+    {
+      "title": "IAEA Partnership with First Lady Melania Trump Initiative   to Advance Nuclear Technology Education for Peaceful Purposes",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-14T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-14T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
       "url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
@@ -351,70 +381,65 @@
       "categories": [
         "biological"
       ]
-    },
-    {
-      "title": "Megadeath and Anthrax Coming To Minnesota In May 2027",
-      "url": "https://squatchrocks.com/ixp/164/p/megadeath-anthrax-mystic-lake-amphitheater-2027/",
-      "source_domain": "squatchrocks.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T00:30:00+00:00",
-      "language": "English",
-      "image_url": "https://townsquare.media/site/164/files/2026/11/attachment-gettyimages-610278132.jpg?&q=75&format=natural",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "biological"
-      ]
-    },
-    {
-      "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
-      "url": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 54,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:19.924985+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 75,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:18.308084+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 233,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:16.711807+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 51,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:15.104127+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 935,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:13.496752+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 661,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:11.827254+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 195,
+      "window_hours": 24,
+      "fetched_at": "2026-12-15T00:50:10.192129+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 43,
@@ -1534,71 +1559,15 @@
       "fetched_at": "2026-12-01T01:20:53.164957+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 37,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:46.921252+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 76,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:45.167644+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 168,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:43.509158+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 182,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:41.899799+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 761,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:40.228671+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 585,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:38.524146+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 117,
-      "window_hours": 24,
-      "fetched_at": "2026-11-30T06:42:36.868507+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 168,
-    "biological": 773,
-    "nuclear": 744,
-    "radiological": 73,
-    "explosives": 168,
-    "autonomous_weapons": 76,
-    "directed_energy": 43
+    "chemical": 195,
+    "biological": 661,
+    "nuclear": 935,
+    "radiological": 51,
+    "explosives": 233,
+    "autonomous_weapons": 75,
+    "directed_energy": 54
   }
 }
