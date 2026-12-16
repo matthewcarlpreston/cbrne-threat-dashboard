@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T00:50:19.933957+00:00",
+  "generated_at": "2026-12-16T02:03:39.067612+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 23,
+  "total_items": 21,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,23 +13,83 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 5,
-    "biological": 1,
-    "nuclear": 15,
+    "chemical": 6,
+    "biological": 0,
+    "nuclear": 13,
     "radiological": 0,
     "explosives": 2,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 13,
-    "Netherlands": 3,
-    "United States": 4,
-    "Syria": 1,
-    "Azerbaijan": 1,
-    "India": 1
+    "Netherlands": 5,
+    "India": 1,
+    "Austria": 11,
+    "United States": 3,
+    "Syria": 1
   },
   "items": [
+    {
+      "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+      "url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"lang\">ppuhm</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time class=\"datetime\" datetime=\"2026-12-15T13:50:03+01:00\" title=\"Tuesday 15 December  2026 - 13:50\">Tue 15",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-15T12:50:03+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
+      "url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situatio",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-15T12:17:51+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
+      "url": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council</span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><span>New York–14 December 2026</span></p><p><span>Mr. President, Distinguished Members of the Security Council,&nbsp;</span></p><p><span>Thank you for the opportunity to update the Council on the work of the Organi",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-15T12:09:32+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "NIA searches houses of all 10 accused in Punjab over IED blast in Himachal Nalagarh police station",
+      "url": "https://www.prokerala.com/news/articles/a1849267.html",
+      "source_domain": "prokerala.com",
+      "source_country": "India",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-15T11:45:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
     {
       "title": "IAEA Partnership with First Lady Melania Trump Initiative   to Advance Nuclear Technology Education for Peaceful Purposes",
       "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
@@ -288,102 +348,65 @@
       "categories": [
         "explosives"
       ]
-    },
-    {
-      "title": "Car bomb explodes in Mexico",
-      "url": "https://www.trend.az/world/4252936.html",
-      "source_domain": "trend.az",
-      "source_country": "Azerbaijan",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-02T00:30:00+00:00",
-      "language": "English",
-      "image_url": "https://www.trend.az/imagen/4252936",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
-    },
-    {
-      "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
-      "url": "http://www.iaea.org/newscenter/news/women-in-nuclear-china-hosts-iaea-lise-meitner-programme",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-02T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-uses-nuclear-science-to-assess-nepals-water-resources-after-devastating-floods",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-02T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "OPCW launches guidelines to prevent misuse of chemicals across global supply chains",
-      "url": "https://www.opcw.org/media-centre/news/2026/12/opcw-launches-guidelines-prevent-misuse-chemicals-across-global-supply",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">OPCW launches guidelines to prevent misuse of chemicals across global supply chains </span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><span lang=\"EN-GB\">THE HAGUE, Netherlands— 1 December 2026 —The Organisation for the Prohibition of Chemical Weapons (OPCW)&nbsp;launched the </span><em><span lang=\"EN-GB\">Indicative Guidelines on Know Your Customer (KYC) in the Chemic",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T09:21:56+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds",
-      "url": "https://www.newindianexpress.com/world/2026/Dec/01/lebanon-arrests-former-assad-aide-over-2013-chemical-attack-that-killed-hundreds-2",
-      "source_domain": "newindianexpress.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T06:30:00+00:00",
-      "language": "English",
-      "image_url": "https://cf-images.assettype.com/newindianexpress%2F2026-12-01%2Ftks88mz4%2FAP26334505899933-1.jpg?rect=0%2C222%2C6000%2C3150&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Megadeath and Anthrax Coming To Minnesota In May 2027",
-      "url": "https://mix108.com/megadeath-anthrax-mystic-lake-amphitheater-2027/",
-      "source_domain": "mix108.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-01T02:30:00+00:00",
-      "language": "English",
-      "image_url": "https://townsquare.media/site/164/files/2026/11/attachment-gettyimages-610278132.jpg?&q=75&format=natural",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "biological"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 63,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:39.059347+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 139,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:37.469398+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 319,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:35.855788+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 43,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:34.236448+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 949,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:32.645775+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 740,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:31.042143+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 199,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T02:03:29.453757+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 54,
@@ -1447,127 +1470,15 @@
       "fetched_at": "2026-12-03T06:31:16.158546+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 58,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:11.810016+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 125,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:10.193275+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 255,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:08.589386+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 105,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:07.001909+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 683,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:05.410559+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 639,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:03.806949+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 140,
-      "window_hours": 24,
-      "fetched_at": "2026-12-02T01:29:02.217379+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 42,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:21:02.704722+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 109,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:21:01.114349+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 258,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:20:59.506903+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 160,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:20:57.914325+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 655,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:20:56.329410+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 654,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:20:54.753043+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 178,
-      "window_hours": 24,
-      "fetched_at": "2026-12-01T01:20:53.164957+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 195,
-    "biological": 661,
-    "nuclear": 935,
-    "radiological": 51,
-    "explosives": 233,
-    "autonomous_weapons": 75,
-    "directed_energy": 54
+    "chemical": 199,
+    "biological": 740,
+    "nuclear": 949,
+    "radiological": 43,
+    "explosives": 319,
+    "autonomous_weapons": 139,
+    "directed_energy": 63
   }
 }
