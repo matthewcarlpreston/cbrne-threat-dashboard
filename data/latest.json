@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:03:39.067612+00:00",
+  "generated_at": "2026-12-16T16:50:28.766123+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 21,
+  "total_items": 19,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,11 +13,11 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 6,
+    "chemical": 5,
     "biological": 0,
     "nuclear": 13,
     "radiological": 0,
-    "explosives": 2,
+    "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
@@ -25,8 +25,7 @@
     "Netherlands": 5,
     "India": 1,
     "Austria": 11,
-    "United States": 3,
-    "Syria": 1
+    "United States": 2
   },
   "items": [
     {
@@ -316,41 +315,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Lebanon to hand over to France a wanted Syrian ex - general over chemical attacks – Ya Libnan",
-      "url": "https://yalibnan.com/2026/12/02/lebanon-to-hand-a-wanted-syrian-ex-general-to-france/",
-      "source_domain": "yalibnan.com",
-      "source_country": "Syria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-02T03:30:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Series of car bombs shake north - central Mexico as cartel turf war rages",
-      "url": "http://www.thegazette.com/news/world/series-of-car-bombs-shake-north-central-mexico-as-cartel-turf-war-rages/article_18050903-3a76-5b36-a275-bd8ee5984f93.html",
-      "source_domain": "thegazette.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-02T02:15:00+00:00",
-      "language": "English",
-      "image_url": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/c/aa/caa84556-0aa9-5135-a701-06628c71a1f9/6b0f33ff83a67.image.jpg?crop=1600%2C840%2C0%2C112",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 70,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:28.756766+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 113,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:27.152081+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 245,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:25.546927+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 40,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:23.953422+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 870,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:22.347206+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 1209,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:20.717055+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 130,
+      "window_hours": 24,
+      "fetched_at": "2026-12-16T16:50:19.093333+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 63,
@@ -1473,12 +1496,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 199,
-    "biological": 740,
-    "nuclear": 949,
-    "radiological": 43,
-    "explosives": 319,
-    "autonomous_weapons": 139,
-    "directed_energy": 63
+    "chemical": 130,
+    "biological": 1209,
+    "nuclear": 870,
+    "radiological": 40,
+    "explosives": 245,
+    "autonomous_weapons": 113,
+    "directed_energy": 70
   }
 }
