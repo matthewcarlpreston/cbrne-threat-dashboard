@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T12:35:45.008768+00:00",
+  "generated_at": "2026-12-17T21:55:18.909700+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 18,
+  "total_items": 20,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,21 +13,51 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 5,
+    "chemical": 6,
     "biological": 0,
-    "nuclear": 12,
+    "nuclear": 13,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Netherlands": 5,
+    "Netherlands": 6,
+    "Austria": 11,
     "India": 1,
-    "Austria": 10,
     "United States": 2
   },
   "items": [
+    {
+      "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
+      "url": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
+      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW)\" height=\"417\" src=",
+      "source_domain": "OPCW",
+      "source_country": "Netherlands",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-17T14:38:47+00:00",
+      "source": "rss",
+      "rss_feed_name": "OPCW",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+      "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-17T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
       "url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
@@ -303,6 +333,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 54,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:18.898201+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 98,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:17.287310+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 240,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:15.674884+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 59,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:13.935790+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 676,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:12.343419+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 1241,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:10.742139+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 96,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T21:55:09.142412+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 66,
@@ -1593,12 +1679,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 98,
-    "biological": 1581,
-    "nuclear": 667,
+    "chemical": 96,
+    "biological": 1241,
+    "nuclear": 676,
     "radiological": 59,
-    "explosives": 257,
-    "autonomous_weapons": 94,
-    "directed_energy": 66
+    "explosives": 240,
+    "autonomous_weapons": 98,
+    "directed_energy": 54
   }
 }
