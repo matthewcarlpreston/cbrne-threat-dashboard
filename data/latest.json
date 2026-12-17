@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T23:51:40.099059+00:00",
+  "generated_at": "2026-12-17T04:58:17.275592+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 19,
+  "total_items": 18,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,7 +15,7 @@
   "category_counts": {
     "chemical": 5,
     "biological": 0,
-    "nuclear": 13,
+    "nuclear": 12,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
@@ -24,7 +24,7 @@
   "country_counts": {
     "Netherlands": 5,
     "India": 1,
-    "Austria": 11,
+    "Austria": 10,
     "United States": 2
   },
   "items": [
@@ -300,24 +300,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-03T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 69,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:17.266850+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 92,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:15.662422+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 288,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:14.084622+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 58,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:12.505999+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 655,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:10.904319+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 1698,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:09.320347+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 118,
+      "window_hours": 24,
+      "fetched_at": "2026-12-17T04:58:07.737806+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 82,
@@ -1552,12 +1593,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 124,
-    "biological": 1557,
-    "nuclear": 707,
-    "radiological": 52,
-    "explosives": 283,
-    "autonomous_weapons": 91,
-    "directed_energy": 82
+    "chemical": 118,
+    "biological": 1698,
+    "nuclear": 655,
+    "radiological": 58,
+    "explosives": 288,
+    "autonomous_weapons": 92,
+    "directed_energy": 69
   }
 }
