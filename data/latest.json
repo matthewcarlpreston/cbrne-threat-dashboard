@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T04:18:52.331032+00:00",
+  "generated_at": "2026-12-18T12:11:14.360890+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 19,
+  "total_items": 18,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,19 +15,33 @@
   "category_counts": {
     "chemical": 6,
     "biological": 0,
-    "nuclear": 12,
+    "nuclear": 11,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
+    "Austria": 11,
     "Netherlands": 6,
-    "Austria": 10,
-    "India": 1,
-    "United States": 2
+    "India": 1
   },
   "items": [
+    {
+      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-18T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
       "url": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
@@ -283,41 +297,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Fire kills five at Russia main nuclear weapons research centre",
-      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
-      "source_domain": "euronews.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-04T11:00:00+00:00",
-      "language": "English",
-      "image_url": "https://images.euronews.com/articles/stories/10/02/01/99/1200x675_cmsv2_8e45fa94-0ab1-5d14-9ce1-7f073c3b3e3c-10020199.jpg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "That Security Clearance Jensen Huang Wasnt Sure He Had Was a Q Clearance , Likely for Simulated Nuclear Tests",
-      "url": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
-      "source_domain": "gizmodo.com",
-      "source_country": "United States",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-04T04:30:00+00:00",
-      "language": "English",
-      "image_url": "https://gizmodo.com/app/uploads/2026/12/Huang-1200x675.jpeg",
-      "source": "gdelt",
-      "gdelt_query_tag": "wmd_theme",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 48,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:14.348537+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 66,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:12.696221+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 215,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:11.031212+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 54,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:09.401383+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 663,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:07.760790+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 984,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:06.045963+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 126,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T12:11:04.377711+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 51,
@@ -1661,71 +1699,15 @@
       "fetched_at": "2026-12-04T20:28:16.536732+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 80,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:11.434033+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 118,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:09.777117+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 253,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:08.099737+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 92,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:06.471645+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 788,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:04.674200+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 669,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:02.932674+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 168,
-      "window_hours": 24,
-      "fetched_at": "2026-12-04T07:38:01.312880+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 94,
-    "biological": 1025,
-    "nuclear": 655,
-    "radiological": 62,
-    "explosives": 214,
-    "autonomous_weapons": 87,
-    "directed_energy": 51
+    "chemical": 126,
+    "biological": 984,
+    "nuclear": 663,
+    "radiological": 54,
+    "explosives": 215,
+    "autonomous_weapons": 66,
+    "directed_energy": 48
   }
 }
