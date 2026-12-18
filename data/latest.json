@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T21:55:18.909700+00:00",
+  "generated_at": "2026-12-18T04:18:52.331032+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 20,
+  "total_items": 19,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,7 +15,7 @@
   "category_counts": {
     "chemical": 6,
     "biological": 0,
-    "nuclear": 13,
+    "nuclear": 12,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
@@ -23,7 +23,7 @@
   },
   "country_counts": {
     "Netherlands": 6,
-    "Austria": 11,
+    "Austria": 10,
     "India": 1,
     "United States": 2
   },
@@ -315,24 +315,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-04T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 51,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:52.318232+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 87,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:50.688253+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 214,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:49.092642+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 62,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:47.456634+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 655,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:45.842429+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 1025,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:44.231383+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 94,
+      "window_hours": 24,
+      "fetched_at": "2026-12-18T04:18:42.610960+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 54,
@@ -1679,12 +1720,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 96,
-    "biological": 1241,
-    "nuclear": 676,
-    "radiological": 59,
-    "explosives": 240,
-    "autonomous_weapons": 98,
-    "directed_energy": 54
+    "chemical": 94,
+    "biological": 1025,
+    "nuclear": 655,
+    "radiological": 62,
+    "explosives": 214,
+    "autonomous_weapons": 87,
+    "directed_energy": 51
   }
 }
