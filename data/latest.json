@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:00:23.428371+00:00",
+  "generated_at": "2026-12-20T21:14:21.365284+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 19,
@@ -315,6 +315,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 66,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:21.353026+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 40,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:19.754945+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 177,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:18.155927+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 73,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:16.554724+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 582,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:14.961254+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 668,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:13.356978+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 134,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T21:14:11.767846+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 38,
@@ -1882,71 +1938,15 @@
       "fetched_at": "2026-12-07T06:44:09.319079+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 50,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:48.122750+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 87,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:46.529794+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 124,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:44.926899+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 149,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:43.098276+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 726,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:41.462470+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 680,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:39.827222+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 137,
-      "window_hours": 24,
-      "fetched_at": "2026-12-06T20:00:38.214331+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 141,
-    "biological": 710,
-    "nuclear": 604,
-    "radiological": 72,
-    "explosives": 169,
-    "autonomous_weapons": 41,
-    "directed_energy": 38
+    "chemical": 134,
+    "biological": 668,
+    "nuclear": 582,
+    "radiological": 73,
+    "explosives": 177,
+    "autonomous_weapons": 40,
+    "directed_energy": 66
   }
 }
