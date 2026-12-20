@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T11:48:23.651733+00:00",
+  "generated_at": "2026-12-20T17:00:23.428371+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 18,
+  "total_items": 19,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,18 +15,33 @@
   "category_counts": {
     "chemical": 6,
     "biological": 0,
-    "nuclear": 11,
+    "nuclear": 12,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 11,
+    "Austria": 12,
     "Netherlands": 6,
     "India": 1
   },
   "items": [
+    {
+      "title": "Sudan Restores Cancer Treatment with IAEA Support",
+      "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-20T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative",
       "url": "http://www.iaea.org/newscenter/pressreleases/sudan-national-cancer-institute-restarts-radiotherapy-services-with-support-of-iaea-rays-of-hope-initiative",
@@ -300,6 +315,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 38,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:23.415813+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 41,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:21.789222+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 169,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:20.190472+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 72,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:18.576572+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 604,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:16.961669+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 710,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:15.357208+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 141,
+      "window_hours": 24,
+      "fetched_at": "2026-12-20T17:00:13.725722+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 43,
@@ -1871,11 +1942,11 @@
   ],
   "twitter_category_latest": {
     "chemical": 141,
-    "biological": 701,
-    "nuclear": 583,
-    "radiological": 73,
-    "explosives": 160,
-    "autonomous_weapons": 48,
-    "directed_energy": 43
+    "biological": 710,
+    "nuclear": 604,
+    "radiological": 72,
+    "explosives": 169,
+    "autonomous_weapons": 41,
+    "directed_energy": 38
   }
 }
