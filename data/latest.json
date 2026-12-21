@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:25:00.549730+00:00",
+  "generated_at": "2026-12-21T14:32:25.515152+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 19,
@@ -13,20 +13,35 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 6,
+    "chemical": 5,
     "biological": 0,
-    "nuclear": 12,
+    "nuclear": 13,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 12,
-    "Netherlands": 6,
+    "Austria": 13,
+    "Netherlands": 5,
     "India": 1
   },
   "items": [
+    {
+      "title": "The IAEA in 2026",
+      "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-21T00:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "Sudan Restores Cancer Treatment with IAEA Support",
       "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
@@ -297,24 +312,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Ghana President John Dramani Mahama Visits the OPCW",
-      "url": "https://www.opcw.org/media-centre/news/2026/12/ghana-president-john-dramani-mahama-visits-opcw",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Ghana President John Dramani Mahama Visits the OPCW  </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Ghana President John Dramani Mahama Visits the OPCW  \" height=\"417\" src=\"https://www.opcw.org/sites/default/files/styles/column_width_image/public/images/content/55695200699_5b326a358f_k.jpg?itok=i8vGB3KP\" wi",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-07T10:41:27+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 75,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:25.505423+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 53,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:23.866545+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 170,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:22.238850+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 118,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:20.587957+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 701,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:18.951235+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 663,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:17.309243+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 126,
+      "window_hours": 24,
+      "fetched_at": "2026-12-21T14:32:15.668282+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 77,
@@ -1938,71 +1994,15 @@
       "fetched_at": "2026-12-08T01:29:58.049014+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 55,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:18.966225+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 104,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:17.384826+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 150,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:15.796113+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 139,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:14.171594+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 714,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:12.571735+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 678,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:10.976640+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 148,
-      "window_hours": 24,
-      "fetched_at": "2026-12-07T06:44:09.319079+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 117,
-    "biological": 704,
-    "nuclear": 587,
-    "radiological": 73,
-    "explosives": 182,
-    "autonomous_weapons": 40,
-    "directed_energy": 77
+    "chemical": 126,
+    "biological": 663,
+    "nuclear": 701,
+    "radiological": 118,
+    "explosives": 170,
+    "autonomous_weapons": 53,
+    "directed_energy": 75
   }
 }
