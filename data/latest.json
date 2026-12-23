@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T05:05:06.720621+00:00",
+  "generated_at": "2026-12-23T13:17:57.599062+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 19,
+  "total_items": 20,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,18 +15,33 @@
   "category_counts": {
     "chemical": 5,
     "biological": 0,
-    "nuclear": 13,
+    "nuclear": 14,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 13,
+    "Austria": 14,
     "Netherlands": 5,
     "India": 1
   },
   "items": [
+    {
+      "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-23T10:00:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "The IAEA in 2026",
       "url": "http://www.iaea.org/newscenter/multimedia/videos/the-iaea-in-2026",
@@ -35,7 +50,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-21T00:00:00+00:00",
+      "published_date": "2026-12-21T08:46:13+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -50,7 +65,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-20T00:00:00+00:00",
+      "published_date": "2026-12-20T08:00:06+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -80,7 +95,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-18T00:00:00+00:00",
+      "published_date": "2026-12-18T09:57:15+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -110,7 +125,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-17T00:00:00+00:00",
+      "published_date": "2026-12-17T12:52:22+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -186,7 +201,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-14T00:00:00+00:00",
+      "published_date": "2026-12-14T17:00:51+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -201,7 +216,37 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-14T00:00:00+00:00",
+      "published_date": "2026-12-14T14:46:29+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T15:50:00+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-11T15:30:00+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -224,36 +269,6 @@
       ]
     },
     {
-      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-11T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-11T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
       "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
       "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
       "summary": "",
@@ -261,7 +276,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-11T00:00:00+00:00",
+      "published_date": "2026-12-11T12:19:43+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -276,7 +291,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-10T00:00:00+00:00",
+      "published_date": "2026-12-10T16:59:10+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -291,7 +306,7 @@
       "source_country": "Austria",
       "tone": null,
       "themes": [],
-      "published_date": "2026-12-10T00:00:00+00:00",
+      "published_date": "2026-12-10T13:59:53+00:00",
       "source": "rss",
       "rss_feed_name": "IAEA",
       "categories": [
@@ -315,6 +330,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 53,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:57.588599+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 87,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:55.973516+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 238,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:54.352409+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 69,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:52.713872+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 938,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:51.097326+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 713,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:49.489345+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 258,
+      "window_hours": 24,
+      "fetched_at": "2026-12-23T13:17:47.871043+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 45,
@@ -2053,12 +2124,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 228,
-    "biological": 702,
-    "nuclear": 879,
-    "radiological": 77,
-    "explosives": 235,
-    "autonomous_weapons": 85,
-    "directed_energy": 45
+    "chemical": 258,
+    "biological": 713,
+    "nuclear": 938,
+    "radiological": 69,
+    "explosives": 238,
+    "autonomous_weapons": 87,
+    "directed_energy": 53
   }
 }
