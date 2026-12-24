@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T22:41:53.444521+00:00",
+  "generated_at": "2026-12-24T05:13:25.740042+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 21,
+  "total_items": 20,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,14 +15,14 @@
   "category_counts": {
     "chemical": 5,
     "biological": 0,
-    "nuclear": 15,
+    "nuclear": 14,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 15,
+    "Austria": 14,
     "Netherlands": 5,
     "India": 1
   },
@@ -327,24 +327,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-10T00:00:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 39,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:25.731627+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 86,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:24.141088+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 183,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:22.502602+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 87,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:20.889649+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 757,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:19.276802+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 759,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:17.607329+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 232,
+      "window_hours": 24,
+      "fetched_at": "2026-12-24T05:13:16.027558+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 44,
@@ -2139,12 +2180,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 231,
-    "biological": 710,
-    "nuclear": 853,
-    "radiological": 88,
-    "explosives": 218,
-    "autonomous_weapons": 94,
-    "directed_energy": 44
+    "chemical": 232,
+    "biological": 759,
+    "nuclear": 757,
+    "radiological": 87,
+    "explosives": 183,
+    "autonomous_weapons": 86,
+    "directed_energy": 39
   }
 }
