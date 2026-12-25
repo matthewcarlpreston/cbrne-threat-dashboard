@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T13:15:47.830716+00:00",
+  "generated_at": "2026-12-25T22:35:36.776392+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 17,
+  "total_items": 14,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,17 +13,17 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 5,
+    "chemical": 4,
     "biological": 0,
-    "nuclear": 11,
+    "nuclear": 9,
     "radiological": 0,
     "explosives": 1,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "Austria": 11,
-    "Netherlands": 5,
+    "Austria": 9,
+    "Netherlands": 4,
     "India": 1
   },
   "items": [
@@ -237,54 +237,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-11T15:50:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-11T15:30:00+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
-    },
-    {
-      "title": "Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work",
-      "url": "https://www.opcw.org/media-centre/news/2026/12/belgium-provides-eur-280000-voluntary-funding-enhance-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Belgium provides EUR 280,000 in voluntary funding to enhance OPCW’s work</span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"H.E. Mr Wouter Detavernier, Permanent Representative of the Kingdom of Belgium to the OPCW, and OPCW Director-General Sabrina Dallafior. (Photo: OPCW)\" height=\"417\" src=\"https://www.opcw.or",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-11T13:26:52+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 56,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:36.764887+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 81,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:35.167470+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 188,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:33.530593+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 40,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:31.912278+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 642,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:30.305273+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 515,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:28.701818+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 113,
+      "window_hours": 24,
+      "fetched_at": "2026-12-25T22:35:27.071374+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 81,
@@ -2247,12 +2258,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 121,
-    "biological": 576,
-    "nuclear": 785,
-    "radiological": 56,
-    "explosives": 199,
-    "autonomous_weapons": 71,
-    "directed_energy": 81
+    "chemical": 113,
+    "biological": 515,
+    "nuclear": 642,
+    "radiological": 40,
+    "explosives": 188,
+    "autonomous_weapons": 81,
+    "directed_energy": 56
   }
 }
