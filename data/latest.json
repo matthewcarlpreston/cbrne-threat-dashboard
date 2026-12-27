@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T04:44:41.072150+00:00",
+  "generated_at": "2026-12-27T12:48:58.698368+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 16,
+  "total_items": 19,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -17,16 +17,65 @@
     "biological": 0,
     "nuclear": 9,
     "radiological": 0,
-    "explosives": 3,
+    "explosives": 6,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
-    "India": 3,
+    "India": 4,
+    "China": 2,
     "Austria": 9,
     "Netherlands": 4
   },
   "items": [
+    {
+      "title": "NIA Recovers 100 Kg Of Explosive Materials In 2021 Lanjhi IED Blast Case In Jharkhand",
+      "url": "https://idrw.org/nia-recovers-100-kg-of-explosive-materials-in-2021-lanjhi-ied-blast-case-in-jharkhand/",
+      "source_domain": "idrw.org",
+      "source_country": "India",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-27T10:00:00+00:00",
+      "language": "English",
+      "image_url": "https://ommcomnews.com/wp-content/uploads/2026/12/New-Project-26-3.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
+    {
+      "title": "J - K : Rajouri Police arrest terror associate in ongoing investigation ; IED recovered",
+      "url": "http://www.beijingbulletin.com/news/279527235/j-k-rajouri-police-arrest-terror-associate-in-ongoing-investigation-ied-recovered",
+      "source_domain": "beijingbulletin.com",
+      "source_country": "China",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-27T09:45:00+00:00",
+      "language": "English",
+      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/5a579be/4444e866-16a1-4841-9bb5-2edd69d92500/0/ANI-20261227021750-600x315.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
+    {
+      "title": "J - K : Rajouri Police arrest terror associate in ongoing investigation ; IED recovered",
+      "url": "http://www.chinanationalnews.com/news/279527235/j-k-rajouri-police-arrest-terror-associate-in-ongoing-investigation-ied-recovered",
+      "source_domain": "chinanationalnews.com",
+      "source_country": "China",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-27T07:15:00+00:00",
+      "language": "English",
+      "image_url": "https://chitra-api.kreatio.com/api/v1/wps/5a579be/4444e866-16a1-4841-9bb5-2edd69d92500/0/ANI-20261227021750-600x315.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
     {
       "title": "J & K : Police arrest suspected terror associate in Rajouri , recover and destroy IED",
       "url": "https://www.moneycontrol.com/news/india/j-k-police-arrest-suspected-terror-associate-in-rajouri-recover-and-destroy-ied-14111775.html",
@@ -272,6 +321,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 48,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:58.689239+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 102,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:57.064589+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 161,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:55.444736+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 59,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:53.822094+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 975,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:52.218528+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 712,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:50.540687+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 144,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T12:48:48.913266+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 54,
@@ -2343,71 +2448,15 @@
       "fetched_at": "2026-12-14T03:46:03.973837+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 55,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:04:01.754201+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 70,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:04:00.172682+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 166,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:03:58.556580+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 62,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:03:56.977002+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 881,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:03:55.395012+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 725,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:03:53.815744+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 147,
-      "window_hours": 24,
-      "fetched_at": "2026-12-13T12:03:52.221977+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 160,
-    "biological": 657,
-    "nuclear": 930,
-    "radiological": 60,
-    "explosives": 164,
-    "autonomous_weapons": 90,
-    "directed_energy": 54
+    "chemical": 144,
+    "biological": 712,
+    "nuclear": 975,
+    "radiological": 59,
+    "explosives": 161,
+    "autonomous_weapons": 102,
+    "directed_energy": 48
   }
 }
