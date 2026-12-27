@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T21:32:21.075309+00:00",
+  "generated_at": "2026-12-27T04:44:41.072150+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 14,
+  "total_items": 16,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -17,16 +17,48 @@
     "biological": 0,
     "nuclear": 9,
     "radiological": 0,
-    "explosives": 1,
+    "explosives": 3,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
+    "India": 3,
     "Austria": 9,
-    "Netherlands": 4,
-    "India": 1
+    "Netherlands": 4
   },
   "items": [
+    {
+      "title": "J & K : Police arrest suspected terror associate in Rajouri , recover and destroy IED",
+      "url": "https://www.moneycontrol.com/news/india/j-k-police-arrest-suspected-terror-associate-in-rajouri-recover-and-destroy-ied-14111775.html",
+      "source_domain": "moneycontrol.com",
+      "source_country": "India",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-27T04:00:00+00:00",
+      "language": "English",
+      "image_url": "https://images.moneycontrol.com/static-mcnews/2026/09/20260912114738_BRICS-terror.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
+    {
+      "title": "NIA again recovers large explosive materials in Lanjhi IED blast of 2021 in Jharkhand",
+      "url": "https://www.thehindu.com/news/national/jharkhand/nia-again-recovers-large-explosive-materials-in-lanjhi-ied-blast-of-2021-in-jharkhand/article71859788.ece",
+      "source_domain": "thehindu.com",
+      "source_country": "India",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-26T23:30:00+00:00",
+      "language": "English",
+      "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
+      ]
+    },
     {
       "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
       "url": "http://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine",
@@ -240,6 +272,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 54,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:41.063549+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 90,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:39.475892+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 164,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:37.891278+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 60,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:36.300064+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 930,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:34.697935+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 657,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:33.115577+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 160,
+      "window_hours": 24,
+      "fetched_at": "2026-12-27T04:44:31.526131+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 55,
@@ -2311,71 +2399,15 @@
       "fetched_at": "2026-12-13T12:03:52.221977+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 73,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:25.215488+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 96,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:23.598180+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 197,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:21.996625+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 64,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:20.382621+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 856,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:18.777486+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 659,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:17.182505+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 152,
-      "window_hours": 24,
-      "fetched_at": "2026-12-12T21:45:15.563606+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 159,
-    "biological": 594,
-    "nuclear": 834,
-    "radiological": 58,
-    "explosives": 188,
-    "autonomous_weapons": 73,
-    "directed_energy": 55
+    "chemical": 160,
+    "biological": 657,
+    "nuclear": 930,
+    "radiological": 60,
+    "explosives": 164,
+    "autonomous_weapons": 90,
+    "directed_energy": 54
   }
 }
