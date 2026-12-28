@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T05:08:06.575380+00:00",
+  "generated_at": "2026-12-28T15:49:40.660447+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 19,
+  "total_items": 18,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,7 +15,7 @@
   "category_counts": {
     "chemical": 4,
     "biological": 0,
-    "nuclear": 9,
+    "nuclear": 8,
     "radiological": 0,
     "explosives": 6,
     "autonomous_weapons": 0,
@@ -24,7 +24,7 @@
   "country_counts": {
     "India": 4,
     "China": 2,
-    "Austria": 9,
+    "Austria": 8,
     "Netherlands": 4
   },
   "items": [
@@ -303,24 +303,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-14T14:46:29+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 63,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:40.651277+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 120,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:39.067015+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 168,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:37.449128+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 102,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:35.819642+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1723,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:34.172414+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 716,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:32.586669+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 133,
+      "window_hours": 24,
+      "fetched_at": "2026-12-28T15:49:30.984788+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 47,
@@ -2507,12 +2548,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 131,
-    "biological": 724,
-    "nuclear": 1228,
-    "radiological": 81,
-    "explosives": 160,
-    "autonomous_weapons": 90,
-    "directed_energy": 47
+    "chemical": 133,
+    "biological": 716,
+    "nuclear": 1723,
+    "radiological": 102,
+    "explosives": 168,
+    "autonomous_weapons": 120,
+    "directed_energy": 63
   }
 }
