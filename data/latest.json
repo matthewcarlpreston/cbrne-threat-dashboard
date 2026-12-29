@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T15:49:40.660447+00:00",
+  "generated_at": "2026-12-29T01:36:22.182623+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 18,
+  "total_items": 24,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,19 +15,135 @@
   "category_counts": {
     "chemical": 4,
     "biological": 0,
-    "nuclear": 8,
+    "nuclear": 14,
     "radiological": 0,
     "explosives": 6,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
   "country_counts": {
+    "United States": 1,
+    "Israel": 3,
+    "United Kingdom": 1,
+    "Japan": 2,
     "India": 4,
     "China": 2,
-    "Austria": 8,
+    "Austria": 7,
     "Netherlands": 4
   },
   "items": [
+    {
+      "title": "Missile Warhead Market Projected to Reach USD 12 . 44 Billion",
+      "url": "https://www.openpr.com/news/4724996/missile-warhead-market-projected-to-reach-usd-12-44-billion",
+      "source_domain": "openpr.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T20:00:00+00:00",
+      "language": "English",
+      "image_url": "https://cdn.open-pr.com/L/c/Lc28994199_g.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "autonomous_weapon_keyword",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Why Israel needs to build a nuclear reactor | The Jerusalem Post",
+      "url": "https://www.jpost.com:443/business-and-innovation/energy-and-infrastructure/article-919601",
+      "source_domain": "jpost.com",
+      "source_country": "Israel",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T19:00:00+00:00",
+      "language": "English",
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752696",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "US - Cuba tensions : From nuclear weapons to a failed invasion and Trump strikes",
+      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strikes-us-b3109034.html",
+      "source_domain": "independent.co.uk",
+      "source_country": "United Kingdom",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T16:30:00+00:00",
+      "language": "English",
+      "image_url": "https://static.independent.co.uk/2026/03/28/10/21/GettyImages-2268153566.jpg?trim=0,0,0,0&crop=1200:800",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Plutonium in space – tax - payers funding more fun for 11 year - old boys",
+      "url": "https://nuclear-news.net/2026/12/28/4-a-plutonium-in-space-tax-payers-funding-more-fun-for-11-year-old-boys/",
+      "source_domain": "nuclear-news.net",
+      "source_country": "Japan",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T10:00:00+00:00",
+      "language": "English",
+      "image_url": "https://nuclear-news.net/wp-content/uploads/2026/12/boy-i-plutonium.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "New book  Plutopia  exposes the horror legacy of nuclear weapons making . « nuclear - news",
+      "url": "https://nuclear-news.net/2013/04/19/new-book-plutopia-exposes-the-horror-legacy-of-nuclear-weapons-making/",
+      "source_domain": "nuclear-news.net",
+      "source_country": "Japan",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T10:00:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Araghchi reverses course on Iran nuclear weapons fatwa",
+      "url": "https://www.israelnationalnews.com/news/439732",
+      "source_domain": "israelnationalnews.com",
+      "source_country": "Israel",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-28T05:45:00+00:00",
+      "language": "English",
+      "image_url": "https://2.a7.org/files/pictures/000/1194848.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Iran refuses to give up its enriched uranium",
+      "url": "https://www.israelnationalnews.com/news/439719",
+      "source_domain": "israelnationalnews.com",
+      "source_country": "Israel",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-27T23:15:00+00:00",
+      "language": "English",
+      "image_url": "https://2.a7.org/files/pictures/000/1216828.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "NIA Recovers 100 Kg Of Explosive Materials In 2021 Lanjhi IED Blast Case In Jharkhand",
       "url": "https://idrw.org/nia-recovers-100-kg-of-explosive-materials-in-2021-lanjhi-ied-blast-case-in-jharkhand/",
@@ -288,24 +404,65 @@
       "categories": [
         "explosives"
       ]
-    },
-    {
-      "title": "IAEA Partnership with First Lady Melania Trump Initiative   to Advance Nuclear Technology Education for Peaceful Purposes",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-14T17:00:51+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 76,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:22.154817+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 160,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:20.551702+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 179,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:18.947939+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 107,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:17.324149+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1979,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:15.714386+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 670,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:14.096866+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 171,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T01:36:12.449226+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 63,
@@ -2489,71 +2646,15 @@
       "fetched_at": "2026-12-16T02:03:29.453757+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 54,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:19.924985+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 75,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:18.308084+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 233,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:16.711807+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 51,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:15.104127+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 935,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:13.496752+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 661,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:11.827254+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 195,
-      "window_hours": 24,
-      "fetched_at": "2026-12-15T00:50:10.192129+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 133,
-    "biological": 716,
-    "nuclear": 1723,
-    "radiological": 102,
-    "explosives": 168,
-    "autonomous_weapons": 120,
-    "directed_energy": 63
+    "chemical": 171,
+    "biological": 670,
+    "nuclear": 1979,
+    "radiological": 107,
+    "explosives": 179,
+    "autonomous_weapons": 160,
+    "directed_energy": 76
   }
 }
