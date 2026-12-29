@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T01:36:22.182623+00:00",
+  "generated_at": "2026-12-29T14:43:49.717779+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 24,
+  "total_items": 20,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,11 +13,11 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 4,
+    "chemical": 1,
     "biological": 0,
     "nuclear": 14,
     "radiological": 0,
-    "explosives": 6,
+    "explosives": 5,
     "autonomous_weapons": 0,
     "directed_energy": 0
   },
@@ -26,10 +26,10 @@
     "Israel": 3,
     "United Kingdom": 1,
     "Japan": 2,
-    "India": 4,
+    "India": 3,
     "China": 2,
     "Austria": 7,
-    "Netherlands": 4
+    "Netherlands": 1
   },
   "items": [
     {
@@ -343,70 +343,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
-      "url": "https://www.opcw.org/media-centre/speeches-statements/2026/12/statement-director-general-opcw-sabrina-dallafior-united-0",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council</span>\n<span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span lang=\"lang\">ppuhm</span></span>\n<span class=\"field field--name-created field--type-created field--label-hidden\"><time class=\"datetime\" datetime=\"2026-12-15T13:50:03+01:00\" title=\"Tuesday 15 December  2026 - 13:50\">Tue 15",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-15T12:50:03+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic",
-      "url": "https://www.opcw.org/media-centre/news/2026/12/director-general-sabrina-dallafior-updates-un-security-council-opcws-work",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Director-General Sabrina Dallafior updates UN Security Council on OPCW’s work in the Syrian Arab Republic </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Sabrina Dallafior, Director-General of the Organisation for the Prohibition of Chemical Weapons (OPCW), briefs the Security Council meeting on the situatio",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-15T12:17:51+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council",
-      "url": "https://www.opcw.org/media-centre/news/2026/12/statement-director-general-opcw-sabrina-dallafior-united-nations-security",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Statement by the Director-General of the OPCW, Sabrina Dallafior, to the United Nations Security Council</span>\n    <div class=\"paragraph paragraph--type--text paragraph--view-mode--default\">\n          \n  <p><span>New York–14 December 2026</span></p><p><span>Mr. President, Distinguished Members of the Security Council,&nbsp;</span></p><p><span>Thank you for the opportunity to update the Council on the work of the Organi",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-15T12:09:32+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
-    },
-    {
-      "title": "NIA searches houses of all 10 accused in Punjab over IED blast in Himachal Nalagarh police station",
-      "url": "https://www.prokerala.com/news/articles/a1849267.html",
-      "source_domain": "prokerala.com",
-      "source_country": "India",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-15T11:45:00+00:00",
-      "language": "English",
-      "image_url": "",
-      "source": "gdelt",
-      "gdelt_query_tag": "explosives_keyword",
-      "categories": [
-        "explosives"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 89,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:49.707517+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 154,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:48.066102+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 169,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:46.426742+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 101,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:44.788273+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1666,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:43.111270+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 619,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:41.428192+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 173,
+      "window_hours": 24,
+      "fetched_at": "2026-12-29T14:43:39.767133+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 76,
@@ -2649,12 +2644,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 171,
-    "biological": 670,
-    "nuclear": 1979,
-    "radiological": 107,
-    "explosives": 179,
-    "autonomous_weapons": 160,
-    "directed_energy": 76
+    "chemical": 173,
+    "biological": 619,
+    "nuclear": 1666,
+    "radiological": 101,
+    "explosives": 169,
+    "autonomous_weapons": 154,
+    "directed_energy": 89
   }
 }
