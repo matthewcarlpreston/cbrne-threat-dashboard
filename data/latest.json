@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:20:19.594866+00:00",
+  "generated_at": "2026-12-30T13:50:17.811383+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 26,
@@ -444,6 +444,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 60,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:17.806120+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 151,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:16.197149+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 233,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:14.556248+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 85,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:12.946808+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1134,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:11.314631+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 813,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:09.679319+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 157,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T13:50:08.088989+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 82,
@@ -2798,12 +2854,12 @@
     }
   ],
   "twitter_category_latest": {
-    "chemical": 158,
-    "biological": 793,
-    "nuclear": 1183,
-    "radiological": 77,
-    "explosives": 203,
-    "autonomous_weapons": 141,
-    "directed_energy": 82
+    "chemical": 157,
+    "biological": 813,
+    "nuclear": 1134,
+    "radiological": 85,
+    "explosives": 233,
+    "autonomous_weapons": 151,
+    "directed_energy": 60
   }
 }
