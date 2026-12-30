@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T23:15:20.196821+00:00",
+  "generated_at": "2026-12-30T05:20:19.594866+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 20,
+  "total_items": 26,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,25 +13,123 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 1,
+    "chemical": 2,
     "biological": 0,
-    "nuclear": 14,
+    "nuclear": 18,
     "radiological": 0,
     "explosives": 5,
     "autonomous_weapons": 0,
-    "directed_energy": 0
+    "directed_energy": 1
   },
   "country_counts": {
-    "United States": 1,
+    "United States": 4,
+    "Philippines": 1,
+    "Syria": 1,
+    "Japan": 3,
     "Israel": 3,
     "United Kingdom": 1,
-    "Japan": 2,
     "India": 3,
     "China": 2,
     "Austria": 7,
     "Netherlands": 1
   },
   "items": [
+    {
+      "title": "North Korean leader condemns US over Cuba , says nuclear weapons expansion protects his country",
+      "url": "http://www.dailyadvance.com/news/world/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/article_4870e760-e826-5f87-a5ac-fa3550a8a477.html",
+      "source_domain": "dailyadvance.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T03:45:00+00:00",
+      "language": "English",
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/dailyadvance.com/content/tncms/assets/v3/editorial/5/f3/5f3badac-3449-5c2b-b274-a36baa71afa6/6b29d06e86079.image.jpg?crop=1767%2C928%2C0%2C123",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "North Korean leader condemns US over Cuba , says nuclear weapons expansion protects his country",
+      "url": "https://www.manilatimes.net/2026/12/30/world/asia-oceania/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/2498899",
+      "source_domain": "manilatimes.net",
+      "source_country": "Philippines",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T03:45:00+00:00",
+      "language": "English",
+      "image_url": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1410137.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "North Korean leader condemns US over Cuba , says nuclear weapons protects his country",
+      "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
+      "source_domain": "abcnews.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T02:15:00+00:00",
+      "language": "English",
+      "image_url": "https://i.abcnewsfe.com/a/842a927b-35a0-4259-9c6c-8888d3ce64c3/wirestory_a9685f15332f37317ac92d8c564b2bd1_16x9.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "New York Times : Hezbollah Recruits Chemical Weapons Specialists From Assad Government",
+      "url": "https://www.islamicinvitationturkey.com/new-york-times-hezbollah-recruits-chemical-weapons-specialists-from/",
+      "source_domain": "islamicinvitationturkey.com",
+      "source_country": "Syria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-29T23:00:00+00:00",
+      "language": "English",
+      "image_url": "https://www.islamicinvitationturkey.com/wp-content/uploads/2026/12/tg_post_6251_opt.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "This algorithm can detect underground nuclear testing",
+      "url": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
+      "source_domain": "scientificamerican.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-29T21:15:00+00:00",
+      "language": "English",
+      "image_url": "https://static.scientificamerican.com/dam/asset/b3e5f340-9669-49f5-867c-6dd07f49de37/fourier-algorithm.jpg?m=1797964262.521",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "The Year of the Laser Weapon ? How a Sci - Fi Concept Became a Lot More Real",
+      "url": "https://www.cnet.com/tech/computing/laser-weapons-directed-energy-2026/",
+      "source_domain": "cnet.com",
+      "source_country": "Japan",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-29T18:45:00+00:00",
+      "language": "English",
+      "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/locust-x-3-0027-edit__banner.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "directed_energy_keyword",
+      "categories": [
+        "directed_energy"
+      ]
+    },
     {
       "title": "Missile Warhead Market Projected to Reach USD 12 . 44 Billion",
       "url": "https://www.openpr.com/news/4724996/missile-warhead-market-projected-to-reach-usd-12-44-billion",
@@ -346,6 +444,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 82,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:19.576768+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 141,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:17.908285+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 203,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:16.214855+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 77,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:14.551084+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 1183,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:12.874507+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 793,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:11.171253+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 158,
+      "window_hours": 24,
+      "fetched_at": "2026-12-30T05:20:09.511963+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 90,
@@ -2641,71 +2795,15 @@
       "fetched_at": "2026-12-16T16:50:19.093333+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 63,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:39.059347+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 139,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:37.469398+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 319,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:35.855788+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 43,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:34.236448+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 949,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:32.645775+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 740,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:31.042143+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 199,
-      "window_hours": 24,
-      "fetched_at": "2026-12-16T02:03:29.453757+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 157,
-    "biological": 715,
-    "nuclear": 1206,
-    "radiological": 82,
-    "explosives": 198,
-    "autonomous_weapons": 143,
-    "directed_energy": 90
+    "chemical": 158,
+    "biological": 793,
+    "nuclear": 1183,
+    "radiological": 77,
+    "explosives": 203,
+    "autonomous_weapons": 141,
+    "directed_energy": 82
   }
 }
