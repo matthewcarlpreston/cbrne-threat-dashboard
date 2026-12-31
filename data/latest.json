@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:02:36.024542+00:00",
+  "generated_at": "2026-12-31T23:17:35.624522+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 35,
+  "total_items": 38,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,27 +13,90 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 5,
-    "biological": 0,
-    "nuclear": 24,
+    "chemical": 4,
+    "biological": 1,
+    "nuclear": 27,
     "radiological": 0,
     "explosives": 5,
     "autonomous_weapons": 0,
     "directed_energy": 1
   },
   "country_counts": {
+    "United States": 13,
     "Austria": 8,
     "Israel": 4,
     "Syria": 3,
-    "United States": 9,
     "Philippines": 1,
     "Japan": 3,
     "United Kingdom": 1,
     "India": 3,
-    "China": 2,
-    "Netherlands": 1
+    "China": 2
   },
   "items": [
+    {
+      "title": "Pentagon Report Says Chinese Warhead Production Continues At Slower Pace - Federation of American Scientists",
+      "url": "https://fas.org/publication/pentagon-report-says-chinese-warhead-production-continues-at-slower-pace/",
+      "source_domain": "fas.org",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T18:45:00+00:00",
+      "language": "English",
+      "image_url": "https://fas.org/wp-content/uploads/2026/12/Untitled-1.png",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Joe Rogan Floats Wild Theory Aliens Are Disarming Nuclear Weapons",
+      "url": "https://radaronline.com/p/joe-rogan-wild-theory-aliens-nuclear-weapons/",
+      "source_domain": "radaronline.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T18:30:00+00:00",
+      "language": "English",
+      "image_url": "https://media.radaronline.com/brand-img/qTClTbK9v/1200x628/joe-rogan-wild-theory-aliens-nuclear-weapons-1798676291001.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "DRONE THREAT : Trump Administration Expands Defenses Around America Nuclear Weapons Sites – The Yeshiva World",
+      "url": "https://www.theyeshivaworld.com/news/general/2643626/drone-threat-trump-administration-expands-defenses-around-americas-nuclear-weapons-sites.html",
+      "source_domain": "theyeshivaworld.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T18:15:00+00:00",
+      "language": "English",
+      "image_url": "https://www.theyeshivaworld.com/wp-content/uploads/2026/12/mark-7-nucler-bomb-1024x696.jpg.optimal.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Rare Welder Anthrax Case Treated With Stockpiled Antitoxin After Teen Develops Severe Lung Failure",
+      "url": "https://www.medicaldaily.com/young-welder-survives-rare-anthrax-like-infection-483010",
+      "source_domain": "medicaldaily.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T15:30:00+00:00",
+      "language": "English",
+      "image_url": "https://d.medicaldaily.com/en/full/490435/anthrax.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "biological"
+      ]
+    },
     {
       "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
       "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
@@ -569,24 +632,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting",
-      "url": "https://www.opcw.org/media-centre/news/2026/11/countries-advance-efforts-uphold-chemical-weapons-ban-annual-national",
-      "summary": "<span class=\"field field--name-title field--type-string field--label-hidden\">Countries advance efforts to uphold chemical weapons ban at annual national authorities meeting </span>\n  \n\n\n  <div class=\"paragraph paragraph--type--image-with-caption paragraph--view-mode--default opcw-single-image\">\n          <figure>\n          <img alt=\"Participants pose for a group photo during the 28th Annual Meeting of National Authorities (AMNA) at OPCW Headquarters in The Hague. (Photo: OPCW)\" height=\"417\" src=",
-      "source_domain": "OPCW",
-      "source_country": "Netherlands",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-17T14:38:47+00:00",
-      "source": "rss",
-      "rss_feed_name": "OPCW",
-      "categories": [
-        "chemical"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 55,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:35.591767+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 93,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:33.980556+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 222,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:32.373192+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 54,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:30.771907+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 736,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:29.180928+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 734,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:27.584331+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 128,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T23:17:25.965956+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 38,
@@ -2882,71 +2986,15 @@
       "fetched_at": "2026-12-18T04:18:42.610960+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 54,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:18.898201+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 98,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:17.287310+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 240,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:15.674884+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 59,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:13.935790+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 676,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:12.343419+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 1241,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:10.742139+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 96,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T21:55:09.142412+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 165,
-    "biological": 765,
-    "nuclear": 869,
-    "radiological": 95,
-    "explosives": 191,
-    "autonomous_weapons": 89,
-    "directed_energy": 38
+    "chemical": 128,
+    "biological": 734,
+    "nuclear": 736,
+    "radiological": 54,
+    "explosives": 222,
+    "autonomous_weapons": 93,
+    "directed_energy": 55
   }
 }
