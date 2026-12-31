@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T05:23:18.196459+00:00",
+  "generated_at": "2026-12-31T14:02:36.024542+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 26,
+  "total_items": 35,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,27 +13,185 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 2,
+    "chemical": 5,
     "biological": 0,
-    "nuclear": 18,
+    "nuclear": 24,
     "radiological": 0,
     "explosives": 5,
     "autonomous_weapons": 0,
     "directed_energy": 1
   },
   "country_counts": {
-    "United States": 4,
+    "Austria": 8,
+    "Israel": 4,
+    "Syria": 3,
+    "United States": 9,
     "Philippines": 1,
-    "Syria": 1,
     "Japan": 3,
-    "Israel": 3,
     "United Kingdom": 1,
     "India": 3,
     "China": 2,
-    "Austria": 7,
     "Netherlands": 1
   },
   "items": [
+    {
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T11:14:06+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "source_domain": "IAEA",
+      "source_country": "Austria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-31T10:34:04+00:00",
+      "source": "rss",
+      "rss_feed_name": "IAEA",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IDF drills defenses against potential Iranian chemical attack , no increased risk",
+      "url": "https://www.jpost.com/israel-news/article-919865",
+      "source_domain": "jpost.com",
+      "source_country": "Israel",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T21:30:00+00:00",
+      "language": "English",
+      "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/720191",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
+      "url": "https://naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+      "source_domain": "naharnet.com",
+      "source_country": "Syria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T19:00:00+00:00",
+      "language": "English",
+      "image_url": "http://images2.naharnet.com/images/278300/w140.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "NATO is bracing for Russia to launch nuclear weapon into space",
+      "url": "https://www.dailymail.com/news/article-16402015/NATO-bracing-Russia-nuclear-weapon-space.html",
+      "source_domain": "dailymail.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T16:30:00+00:00",
+      "language": "English",
+      "image_url": "https://i.dailymail.com/1s/2026/12/30/15/113347257-0-image-m-74_1798643306666.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "NATO Prepares For Possibility that Russia Might Launch a Nuclear Weapon Into Space , Secretary General Says",
+      "url": "https://www.ibtimes.com/nato-russia-nuclear-weapons-space-preparations-3811416",
+      "source_domain": "ibtimes.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T16:15:00+00:00",
+      "language": "English",
+      "image_url": "https://d.ibtimes.com/en/full/4653875/vladimir-putin.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "IRAN BLAMES ISRAEL : Tehran Accuses Mossad Of Assassinating Key Chemical Weapons Scientist",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2643042/iran-blames-israel-tehran-accuses-mossad-of-assassinating-key-chemical-weapons-scientist.html",
+      "source_domain": "theyeshivaworld.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T15:15:00+00:00",
+      "language": "English",
+      "image_url": "https://www.theyeshivaworld.com/wp-content/uploads/2026/12/d2f5469c-819a-4d82-bb0a-5cce0d081264_tumb_800X480.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "North Korean leader condemns US over Cuba , says nuclear weapons expansion protects his country",
+      "url": "https://www.journalgazette.net/news/world/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/article_ab576cb3-3229-595a-95af-a64b35fbade6.html",
+      "source_domain": "journalgazette.net",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T15:00:00+00:00",
+      "language": "English",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/journalgazette.net/content/tncms/assets/v3/editorial/d/1c/d1cd1810-b41d-5ab5-90c5-4dceab3bdaed/6b351134df81b.image.jpg?crop=1397%2C733%2C197%2C127",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "Iran For the First Time Accused Israel of Assassinating a Chemist Believed to Be Leading Its Chemical Weapons Program",
+      "url": "https://www.ibtimes.com/iran-accuses-israel-assassination-chemist-3811412",
+      "source_domain": "ibtimes.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T13:30:00+00:00",
+      "language": "English",
+      "image_url": "https://d.ibtimes.com/en/full/4653704/tehran.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "North Korean Leader Condemns US Over Cuba , Says Nuclear Weapons Expansion Protects His Country",
+      "url": "https://english.aawsat.com/world/5358364-north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his",
+      "source_domain": "english.aawsat.com",
+      "source_country": "Syria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2026-12-30T12:00:00+00:00",
+      "language": "English",
+      "image_url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929927.jpeg.webp?VersionId=xwONgQGgtOxUvu3r5AhioR_GNBIV9NMU",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "North Korean leader condemns US over Cuba , says nuclear weapons expansion protects his country",
       "url": "http://www.dailyadvance.com/news/world/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/article_4870e760-e826-5f87-a5ac-fa3550a8a477.html",
@@ -426,24 +584,65 @@
       "categories": [
         "chemical"
       ]
-    },
-    {
-      "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
-      "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-17T12:52:22+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 38,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:36.006202+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 89,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:34.350655+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 191,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:32.711684+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 95,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:31.003905+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 869,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:29.372793+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 765,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:27.690097+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 165,
+      "window_hours": 24,
+      "fetched_at": "2026-12-31T14:02:25.998110+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 39,
@@ -2739,71 +2938,15 @@
       "fetched_at": "2026-12-17T21:55:09.142412+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 66,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:45.001871+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 94,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:43.374861+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 257,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:41.694159+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 59,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:40.034568+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 667,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:38.326975+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 1581,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:36.695072+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 98,
-      "window_hours": 24,
-      "fetched_at": "2026-12-17T12:35:35.034169+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 183,
-    "biological": 782,
-    "nuclear": 977,
-    "radiological": 117,
-    "explosives": 215,
-    "autonomous_weapons": 126,
-    "directed_energy": 39
+    "chemical": 165,
+    "biological": 765,
+    "nuclear": 869,
+    "radiological": 95,
+    "explosives": 191,
+    "autonomous_weapons": 89,
+    "directed_energy": 38
   }
 }
