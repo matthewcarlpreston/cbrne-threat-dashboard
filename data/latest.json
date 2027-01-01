@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:46:01.438527+00:00",
+  "generated_at": "2027-01-01T14:41:01.290061+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
   "total_items": 39,
@@ -22,10 +22,10 @@
     "directed_energy": 1
   },
   "country_counts": {
+    "Syria": 4,
     "United States": 14,
-    "Austria": 8,
+    "Austria": 7,
     "Israel": 4,
-    "Syria": 3,
     "Philippines": 1,
     "Japan": 3,
     "United Kingdom": 1,
@@ -33,6 +33,22 @@
     "China": 2
   },
   "items": [
+    {
+      "title": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
+      "url": "https://mobile.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+      "source_domain": "mobile.naharnet.com",
+      "source_country": "Syria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-01T13:00:00+00:00",
+      "language": "English",
+      "image_url": "http://images2.naharnet.com/images/278300/w140.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "North Korean leader condemns U . S . over Cuba , says nuclear weapons expansion protects his country",
       "url": "https://www.texarkanagazette.com/news/2026/dec/31/north-korean-leader-condemns-us-over-cuba-says/",
@@ -633,24 +649,65 @@
       "categories": [
         "nuclear"
       ]
-    },
-    {
-      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "source_domain": "IAEA",
-      "source_country": "Austria",
-      "tone": null,
-      "themes": [],
-      "published_date": "2026-12-18T09:57:15+00:00",
-      "source": "rss",
-      "rss_feed_name": "IAEA",
-      "categories": [
-        "nuclear"
-      ]
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 56,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:41:01.258391+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 94,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:59.629121+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 285,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:58.007934+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 56,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:56.419230+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 641,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:54.826550+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 678,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:53.166420+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 111,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T14:40:51.561804+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 58,
@@ -2946,71 +3003,15 @@
       "fetched_at": "2026-12-18T21:44:20.000807+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 48,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:14.348537+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 66,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:12.696221+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 215,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:11.031212+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 54,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:09.401383+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 663,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:07.760790+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 984,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:06.045963+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 126,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T12:11:04.377711+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 119,
-    "biological": 713,
-    "nuclear": 633,
+    "chemical": 111,
+    "biological": 678,
+    "nuclear": 641,
     "radiological": 56,
-    "explosives": 234,
-    "autonomous_weapons": 92,
-    "directed_energy": 58
+    "explosives": 285,
+    "autonomous_weapons": 94,
+    "directed_energy": 56
   }
 }
