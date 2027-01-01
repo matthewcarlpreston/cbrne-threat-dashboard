@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T14:41:01.290061+00:00",
+  "generated_at": "2027-01-01T23:23:18.514762+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 39,
+  "total_items": 42,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -15,14 +15,17 @@
   "category_counts": {
     "chemical": 4,
     "biological": 1,
-    "nuclear": 28,
+    "nuclear": 30,
     "radiological": 0,
-    "explosives": 5,
+    "explosives": 6,
     "autonomous_weapons": 0,
     "directed_energy": 1
   },
   "country_counts": {
+    "Pakistan": 1,
+    "Afghanistan": 1,
     "Syria": 4,
+    "Nigeria": 1,
     "United States": 14,
     "Austria": 7,
     "Israel": 4,
@@ -33,6 +36,38 @@
     "China": 2
   },
   "items": [
+    {
+      "title": "Russia Told to Return Ukraine Nuclear Warheads as NATO Dispute Deepens",
+      "url": "https://voiceofvienna.org/russia-told-to-return-ukraines-nuclear-warheads-as-nato-dispute-deepens/",
+      "source_domain": "voiceofvienna.org",
+      "source_country": "Pakistan",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-01T19:30:00+00:00",
+      "language": "English",
+      "image_url": "https://voiceofvienna.org/wp-content/uploads/2025/10/NATO-and-Russian-flags.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
+    {
+      "title": "India and Pakistan Exchange Prisoner and Nuclear Facility Lists",
+      "url": "https://www.khaama.com/india-pakistan-prisoner-nuclear-facility-list-exchange/",
+      "source_domain": "khaama.com",
+      "source_country": "Afghanistan",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-01T18:30:00+00:00",
+      "language": "English",
+      "image_url": "https://www.khaama.com/wp-content/uploads/2027/01/Indina-FM-spokesperson.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "nuclear"
+      ]
+    },
     {
       "title": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
       "url": "https://mobile.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
@@ -47,6 +82,22 @@
       "gdelt_query_tag": "wmd_theme",
       "categories": [
         "nuclear"
+      ]
+    },
+    {
+      "title": "Troops discover and safely detonate IED along Mafa – Ajiri Road in Borno",
+      "url": "https://nationalaccordnewspaper.com/troops-discover-and-safely-detonate-ied-along-mafa-ajiri-road-in-borno/",
+      "source_domain": "nationalaccordnewspaper.com",
+      "source_country": "Nigeria",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-01T00:45:00+00:00",
+      "language": "English",
+      "image_url": "https://nationalaccordnewspaper.com/wp-content/uploads/2026/12/troops-detonates-IED-explosion-in-Borno.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "explosives_keyword",
+      "categories": [
+        "explosives"
       ]
     },
     {
@@ -652,6 +703,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 33,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:18.490946+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 89,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:16.910837+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 352,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:15.317361+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 53,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:13.725122+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 683,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:12.143439+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 682,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:10.562988+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 109,
+      "window_hours": 24,
+      "fetched_at": "2027-01-01T23:23:08.977064+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 56,
@@ -2947,71 +3054,15 @@
       "fetched_at": "2026-12-19T04:15:30.815280+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 47,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:29.795645+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 64,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:28.164323+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 225,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:26.486574+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 51,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:24.868821+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 588,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:23.243429+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 883,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:21.623380+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 147,
-      "window_hours": 24,
-      "fetched_at": "2026-12-18T21:44:20.000807+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 111,
-    "biological": 678,
-    "nuclear": 641,
-    "radiological": 56,
-    "explosives": 285,
-    "autonomous_weapons": 94,
-    "directed_energy": 56
+    "chemical": 109,
+    "biological": 682,
+    "nuclear": 683,
+    "radiological": 53,
+    "explosives": 352,
+    "autonomous_weapons": 89,
+    "directed_energy": 33
   }
 }
