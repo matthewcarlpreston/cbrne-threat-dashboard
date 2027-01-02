@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T23:23:18.514762+00:00",
+  "generated_at": "2027-01-02T05:09:23.461317+00:00",
   "retention_days": 14,
   "lookback_hours": 72,
-  "total_items": 42,
+  "total_items": 49,
   "category_labels": {
     "chemical": "Chemical",
     "biological": "Biological",
@@ -13,7 +13,7 @@
     "directed_energy": "Directed Energy Weapons"
   },
   "category_counts": {
-    "chemical": 4,
+    "chemical": 11,
     "biological": 1,
     "nuclear": 30,
     "radiological": 0,
@@ -22,11 +22,12 @@
     "directed_energy": 1
   },
   "country_counts": {
+    "Unknown": 1,
+    "United States": 20,
     "Pakistan": 1,
     "Afghanistan": 1,
     "Syria": 4,
     "Nigeria": 1,
-    "United States": 14,
     "Austria": 7,
     "Israel": 4,
     "Philippines": 1,
@@ -36,6 +37,118 @@
     "China": 2
   },
   "items": [
+    {
+      "title": "U . S ., Israel renew Iran strikes , citing nuclear push , chemical weapons plots",
+      "url": "https://www.wyomingnewsnow.tv/news/national/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_252e6e79-c528-5741-9444-b27d610cc0d4.html",
+      "source_domain": "wyomingnewsnow.tv",
+      "source_country": "Unknown",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T04:00:00+00:00",
+      "language": "English",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/wyomingnewsnow.tv/content/tncms/custom/image/b2e47b94-535a-11ef-8535-f7e71726e889.png",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "U . S ., Israel renew Iran strikes , citing nuclear push , chemical weapons plots",
+      "url": "https://www.kten.com/news/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_288efba8-342f-5148-81c6-18d2af53b859.html",
+      "source_domain": "kten.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T04:00:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "US suggests Iran was weeks from having material to arm a chemical weapon , in a heavily redacted report with few details - Las Vegas Sun News",
+      "url": "https://lasvegassun.com/news/2027/jan/01/us-suggests-iran-was-weeks-from-having-material-to/",
+      "source_domain": "lasvegassun.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T03:45:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "US suggests Iran was weeks from having material to arm a chemical weapon , in a heavily redacted report with few details",
+      "url": "https://www.times-standard.com/2027/01/01/us-suggests-iran-was-weeks-from-having-material-to-arm-a-chemical-weapon-in-a-heavily-redacted-report-with-few-details/",
+      "source_domain": "times-standard.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T03:45:00+00:00",
+      "language": "English",
+      "image_url": "https://www.times-standard.com/wp-content/uploads/2027/01/APTOPIX_Israel_US_Iran_61764_0688da-2.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "U . S ., Israel renew Iran strikes , citing nuclear push , chemical weapons plots",
+      "url": "https://www.sanfordherald.com/news/national/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_cfd6d26b-a0be-5675-a987-f7ee358f950d.html",
+      "source_domain": "sanfordherald.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T03:45:00+00:00",
+      "language": "English",
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/sanfordherald.com/content/tncms/custom/image/b1cbacb0-2f45-11eb-9ba1-cfc8b4ead4fc.png?crop=80%2C80%2C71%2C0",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "U . S ., Israel renew Iran strikes , citing nuclear push , chemical weapons plots",
+      "url": "https://www.chronicle-tribune.com/news/wire/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_a748cd52-bf04-57ac-9624-74ed1ec61502.html",
+      "source_domain": "chronicle-tribune.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T03:45:00+00:00",
+      "language": "English",
+      "image_url": "",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
+    {
+      "title": "Trump Cites Iran Assassination Plots , Chemical Weapons Program as Reasons for New Strikes",
+      "url": "https://www.theepochtimes.com/us/trump-cites-irans-assassination-plots-chemical-weapons-program-as-reasons-for-new-strikes-6143722",
+      "source_domain": "theepochtimes.com",
+      "source_country": "United States",
+      "tone": null,
+      "themes": [],
+      "published_date": "2027-01-02T03:30:00+00:00",
+      "language": "English",
+      "image_url": "https://img.theepochtimes.com/assets/uploads/2026/12/01/id6143637-GettyImages-2312017256-vs-vs-vs-1080x720.jpg",
+      "source": "gdelt",
+      "gdelt_query_tag": "wmd_theme",
+      "categories": [
+        "chemical"
+      ]
+    },
     {
       "title": "Russia Told to Return Ukraine Nuclear Warheads as NATO Dispute Deepens",
       "url": "https://voiceofvienna.org/russia-told-to-return-ukraines-nuclear-warheads-as-nato-dispute-deepens/",
@@ -703,6 +816,62 @@
     }
   ],
   "twitter_signal": [
+    {
+      "category": "directed_energy",
+      "result_count": 30,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:23.427864+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "autonomous_weapons",
+      "result_count": 94,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:21.839933+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "explosives",
+      "result_count": 616,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:20.243270+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "radiological",
+      "result_count": 205,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:18.634998+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "nuclear",
+      "result_count": 2904,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:17.008981+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "biological",
+      "result_count": 963,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:15.372537+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
+    {
+      "category": "chemical",
+      "result_count": 891,
+      "window_hours": 24,
+      "fetched_at": "2027-01-02T05:09:13.760014+00:00",
+      "source": "twitter",
+      "metric": "counts_recent_v1"
+    },
     {
       "category": "directed_energy",
       "result_count": 33,
@@ -2998,71 +3167,15 @@
       "fetched_at": "2026-12-19T11:39:34.421420+00:00",
       "source": "twitter",
       "metric": "counts_recent_v1"
-    },
-    {
-      "category": "directed_energy",
-      "result_count": 44,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:40.347852+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "autonomous_weapons",
-      "result_count": 69,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:38.767037+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "explosives",
-      "result_count": 209,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:37.161029+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "radiological",
-      "result_count": 41,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:35.578813+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "nuclear",
-      "result_count": 588,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:33.984969+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "biological",
-      "result_count": 851,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:32.401540+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
-    },
-    {
-      "category": "chemical",
-      "result_count": 164,
-      "window_hours": 24,
-      "fetched_at": "2026-12-19T04:15:30.815280+00:00",
-      "source": "twitter",
-      "metric": "counts_recent_v1"
     }
   ],
   "twitter_category_latest": {
-    "chemical": 109,
-    "biological": 682,
-    "nuclear": 683,
-    "radiological": 53,
-    "explosives": 352,
-    "autonomous_weapons": 89,
-    "directed_energy": 33
+    "chemical": 891,
+    "biological": 963,
+    "nuclear": 2904,
+    "radiological": 205,
+    "explosives": 616,
+    "autonomous_weapons": 94,
+    "directed_energy": 30
   }
 }
